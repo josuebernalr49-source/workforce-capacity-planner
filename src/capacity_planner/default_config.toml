@@ -1,0 +1,82 @@
+# Default configuration for the fictional Contoso Clinical Network.
+# Planners can copy this file, edit it and pass it with `--config my_config.toml`.
+
+[planning]
+scenarios = ["Pessimistic", "Conservative", "Optimistic"]
+base_scenario = "Conservative"
+horizon_start = "2026-12"
+horizon_end = "2031-12"
+# Studies with these statuses never consume staff in the plan (their rows are reported, not used).
+excluded_study_statuses = ["Cancelled"]
+# What to do when a time standard appears twice: "max" (never under-staff), "mean" or "first".
+duplicate_standard_policy = "max"
+# Minimum difflib similarity to suggest a master-data name for an unmatched standard.
+similarity_threshold = 0.6
+# +/- change in productivity used for the sensitivity table (0.10 = 10%).
+productivity_sensitivity = 0.10
+# Utilization bands for the gap status: >= at_risk is "At risk", < surplus is "Surplus".
+utilization_at_risk = 0.85
+utilization_surplus = 0.60
+# Hiring advice: a peak gap below this FTE is covered part-time or shared between sites,
+# and a deficit lasting at most spike_max_months is covered with overtime or temporary staff.
+part_time_threshold = 0.5
+spike_max_months = 3
+# Seam check: compare the last N actual months with the first N planned months.
+seam_months = 3
+seam_tolerance = 0.25
+
+[roles]
+order = [
+  "Principal Investigator",
+  "Sub-Investigator",
+  "Study Nurse",
+  "Study Coordinator",
+  "Pharmacist",
+  "Lab Technician",
+  "Data Entry Specialist",
+  "Call Center Agent",
+]
+
+# Workday length per country, in hours. Example: set CL to 8.4 to model a 42-hour week.
+[countries.MX]
+workday_hours = 8.0
+
+[countries.CR]
+workday_hours = 8.0
+
+[countries.PE]
+workday_hours = 8.0
+
+[countries.CL]
+workday_hours = 8.0
+
+[countries.UY]
+workday_hours = 8.0
+
+[sites.ALB]
+name = "Alba Research Center"
+country = "MX"
+locations = ["ALB Centro", "ALB Norte"]
+extra_closures = { "2027-04-30" = "Annual quality audit (site closed)" }
+
+[sites.BRS]
+name = "Brisa Clinical Unit"
+country = "CR"
+locations = ["BRS Principal"]
+
+[sites.CMB]
+name = "Cumbre Clinical Institute"
+country = "PE"
+locations = ["CMB Central", "CMB Movil"]
+extra_closures = { "2027-12-24" = "Year-end closure" }
+removed_holidays = { "2027-06-29" = "Open for a vaccination campaign" }
+
+[sites.DUN]
+name = "Duna Health Center"
+country = "CL"
+locations = ["DUN Central"]
+
+[sites.EVA]
+name = "Eva Clinical Site"
+country = "UY"
+locations = ["EVA Central"]

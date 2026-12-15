@@ -1,0 +1,69 @@
+study,activity,activity_type,milestone
+ATLAS-301,Screening,Scheduled visit,First Activity
+ATLAS-301,Visit 1,Scheduled visit,Follow-up
+ATLAS-301,Visit 2,Scheduled visit,Follow-up
+ATLAS-301,Phone Call 1,Phone contact,Follow-up
+ATLAS-301,Visit 3,Scheduled visit,Follow-up
+ATLAS-301,Visit 4,Scheduled visit,Last Activity
+ATLAS-301,Unscheduled Visit,Unscheduled visit,Follow-up
+ATLAS-301,AE Follow-up,Adverse event (AE / SAE),Follow-up
+ATLAS-301,Data Query Resolution,Data query,Follow-up
+ATLAS-301,Early Termination Visit,Scheduled visit,Early Termination
+BOREAL-102,Screening,Scheduled visit,First Activity
+BOREAL-102,Visit 1,Scheduled visit,Follow-up
+BOREAL-102,Visit 2,Scheduled visit,Follow-up
+BOREAL-102,Final Visit,Scheduled visit,Last Activity
+CORAL-205,Maternal Screening,Scheduled visit,First Activity
+CORAL-205,Maternal Visit 1,Scheduled visit,Follow-up
+CORAL-205,Maternal Visit 2,Scheduled visit,Follow-up
+CORAL-205,Delivery Visit,Scheduled visit,Follow-up
+CORAL-205,Infant Visit 1 (Birth),Scheduled visit,Follow-up
+CORAL-205,Infant Visit 2 (Month 2),Scheduled visit,Follow-up
+CORAL-205,Infant Visit 3 (Month 6),Scheduled visit,Follow-up
+CORAL-205,Infant Visit 4 (Month 12),Scheduled visit,Last Activity
+DUNE-110,Screening,Scheduled visit,First Activity
+DUNE-110,Visit 1,Scheduled visit,Follow-up
+DUNE-110,Visit 2,Scheduled visit,Follow-up
+DUNE-110,Visit 3,Scheduled visit,Follow-up
+DUNE-110,Final Visit,Scheduled visit,Last Activity
+EMBER-404,Enrollment Visit,Scheduled visit,First Activity
+EMBER-404,Weekly Remote Contact,Remote follow-up,Follow-up
+EMBER-404,Illness Visit,Unscheduled visit,Follow-up
+EMBER-404,Month 6 Visit,Scheduled visit,Follow-up
+EMBER-404,Final Visit,Scheduled visit,Last Activity
+FJORD-220,Screening,Scheduled visit,First Activity
+FJORD-220,Visit 1,Scheduled visit,Follow-up
+FJORD-220,Visit 2,Scheduled visit,Follow-up
+FJORD-220,Visit 3,Scheduled visit,Follow-up
+FJORD-220,Visit 4,Scheduled visit,Follow-up
+FJORD-220,Phone Call 1,Phone contact,Follow-up
+FJORD-220,End of Study Visit,Scheduled visit,Last Activity
+GLACIER-150,Screening,Scheduled visit,First Activity
+GLACIER-150,Visit 1,Scheduled visit,Follow-up
+GLACIER-150,Visit 2,Scheduled visit,Follow-up
+GLACIER-150,Visit 3,Scheduled visit,Last Activity
+HARBOR-330,Screening,Scheduled visit,First Activity
+HARBOR-330,Visit 1,Scheduled visit,Follow-up
+HARBOR-330,Visit 2,Scheduled visit,Follow-up
+HARBOR-330,Visit 3,Scheduled visit,Follow-up
+HARBOR-330,Extension Day 1,Scheduled visit,Follow-up
+HARBOR-330,Extension Month 6,Scheduled visit,Follow-up
+HARBOR-330,Extension End,Scheduled visit,Last Activity
+IRIS-012,Single Visit,Scheduled visit,First Activity
+JUNIPER-500,Screening,Scheduled visit,First Activity
+JUNIPER-500,Visit 1,Scheduled visit,Follow-up
+JUNIPER-500,Visit 2,Scheduled visit,Follow-up
+JUNIPER-500,Visit 3,Scheduled visit,Follow-up
+JUNIPER-500,Phone Call 1,Phone contact,Follow-up
+JUNIPER-500,Final Visit,Scheduled visit,Last Activity
+KESTREL-207,Screening,Scheduled visit,First Activity
+KESTREL-207,Visit 1,Scheduled visit,Follow-up
+KESTREL-207,Visit 2,Scheduled visit,Follow-up
+KESTREL-207,Visit 3,Scheduled visit,Follow-up
+KESTREL-207,Final Visit,Scheduled visit,Last Activity
+KESTREL-207,Unscheduled Visit,Unscheduled visit,Follow-up
+LUMEN-118,Screening,Scheduled visit,First Activity
+LUMEN-118,Visit 1,Scheduled visit,Follow-up
+LUMEN-118,Visit 2,Scheduled visit,Follow-up
+LUMEN-118,Visit 3,Scheduled visit,Follow-up
+LUMEN-118,Final Visit,Scheduled visit,Last Activity

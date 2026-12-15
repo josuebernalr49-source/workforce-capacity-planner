@@ -1,0 +1,2039 @@
+month,site,study,activity,quantity
+2025-01,ALB Centro,ATLAS-301,AE Follow-up,11
+2025-01,ALB Centro,ATLAS-301,Data Query Resolution,194
+2025-01,ALB Centro,ATLAS-301,Early Termination Visit,8
+2025-01,ALB Centro,ATLAS-301,Phone Call 1,55
+2025-01,ALB Centro,ATLAS-301,Screening,47
+2025-01,ALB Centro,ATLAS-301,Unscheduled Visit,31
+2025-01,ALB Centro,ATLAS-301,Visit 1,50
+2025-01,ALB Centro,ATLAS-301,Visit 2,55
+2025-01,ALB Centro,ATLAS-301,Visit 3,49
+2025-01,ALB Centro,CORAL-205,Maternal Screening,12
+2025-01,ALB Centro,CORAL-205,Maternal Visit 1,8
+2025-01,ALB Centro,HARBOR-330,Extension Day 1,1
+2025-01,ALB Centro,HARBOR-330,Screening,15
+2025-01,ALB Centro,HARBOR-330,Visit 1,9
+2025-01,ALB Centro,HARBOR-330,Visit 2,13
+2025-01,ALB Centro,HARBOR-330,Visit 3,12
+2025-01,ALB Norte,ATLAS-301,AE Follow-up,4
+2025-01,ALB Norte,ATLAS-301,Data Query Resolution,72
+2025-01,ALB Norte,ATLAS-301,Early Termination Visit,1
+2025-01,ALB Norte,ATLAS-301,Phone Call 1,15
+2025-01,ALB Norte,ATLAS-301,Screening,14
+2025-01,ALB Norte,ATLAS-301,Unscheduled Visit,10
+2025-01,ALB Norte,ATLAS-301,Visit 1,16
+2025-01,ALB Norte,ATLAS-301,Visit 2,21
+2025-01,ALB Norte,ATLAS-301,Visit 3,22
+2025-01,ALB Norte,CORAL-205,Maternal Screening,5
+2025-01,ALB Norte,CORAL-205,Maternal Visit 1,2
+2025-01,ALB Norte,HARBOR-330,Screening,8
+2025-01,ALB Norte,HARBOR-330,Visit 1,4
+2025-01,ALB Norte,HARBOR-330,Visit 2,5
+2025-01,ALB Norte,HARBOR-330,Visit 3,3
+2025-01,BRS Principal,ATLAS-301,AE Follow-up,7
+2025-01,BRS Principal,ATLAS-301,Data Query Resolution,48
+2025-01,BRS Principal,ATLAS-301,Early Termination Visit,2
+2025-01,BRS Principal,ATLAS-301,Phone Call 1,29
+2025-01,BRS Principal,ATLAS-301,Screening,35
+2025-01,BRS Principal,ATLAS-301,Unscheduled Visit,8
+2025-01,BRS Principal,ATLAS-301,Visit 1,33
+2025-01,BRS Principal,ATLAS-301,Visit 2,18
+2025-01,BRS Principal,ATLAS-301,Visit 3,15
+2025-01,BRS Principal,EMBER-404,Enrollment Visit,1
+2025-01,BRS Principal,EMBER-404,Weekly Remote Contact,77
+2025-01,CMB Central,IRIS-012,Single Visit,12
+2025-01,CMB Movil,IRIS-012,Single Visit,4
+2025-01,DUN Central,DUNE-110,Final Visit,13
+2025-01,DUN Central,DUNE-110,Screening,12
+2025-01,DUN Central,DUNE-110,Visit 1,15
+2025-01,DUN Central,DUNE-110,Visit 2,14
+2025-01,DUN Central,DUNE-110,Visit 3,12
+2025-02,ALB Centro,ATLAS-301,AE Follow-up,23
+2025-02,ALB Centro,ATLAS-301,Data Query Resolution,172
+2025-02,ALB Centro,ATLAS-301,Early Termination Visit,9
+2025-02,ALB Centro,ATLAS-301,Phone Call 1,62
+2025-02,ALB Centro,ATLAS-301,Screening,48
+2025-02,ALB Centro,ATLAS-301,Unscheduled Visit,31
+2025-02,ALB Centro,ATLAS-301,Visit 1,53
+2025-02,ALB Centro,ATLAS-301,Visit 2,50
+2025-02,ALB Centro,ATLAS-301,Visit 3,62
+2025-02,ALB Centro,CORAL-205,Maternal Screening,12
+2025-02,ALB Centro,CORAL-205,Maternal Visit 1,9
+2025-02,ALB Centro,CORAL-205,Maternal Visit 2,10
+2025-02,ALB Centro,HARBOR-330,Extension Day 1,10
+2025-02,ALB Centro,HARBOR-330,Screening,15
+2025-02,ALB Centro,HARBOR-330,Visit 1,22
+2025-02,ALB Centro,HARBOR-330,Visit 2,13
+2025-02,ALB Centro,HARBOR-330,Visit 3,9
+2025-02,ALB Norte,ATLAS-301,AE Follow-up,6
+2025-02,ALB Norte,ATLAS-301,Data Query Resolution,87
+2025-02,ALB Norte,ATLAS-301,Early Termination Visit,3
+2025-02,ALB Norte,ATLAS-301,Phone Call 1,27
+2025-02,ALB Norte,ATLAS-301,Screening,25
+2025-02,ALB Norte,ATLAS-301,Unscheduled Visit,12
+2025-02,ALB Norte,ATLAS-301,Visit 1,28
+2025-02,ALB Norte,ATLAS-301,Visit 2,24
+2025-02,ALB Norte,ATLAS-301,Visit 3,24
+2025-02,ALB Norte,CORAL-205,Maternal Screening,4
+2025-02,ALB Norte,CORAL-205,Maternal Visit 1,5
+2025-02,ALB Norte,CORAL-205,Maternal Visit 2,3
+2025-02,ALB Norte,HARBOR-330,Screening,4
+2025-02,ALB Norte,HARBOR-330,Visit 1,9
+2025-02,ALB Norte,HARBOR-330,Visit 2,4
+2025-02,ALB Norte,HARBOR-330,Visit 3,3
+2025-02,BRS Principal,ATLAS-301,AE Follow-up,16
+2025-02,BRS Principal,ATLAS-301,Data Query Resolution,60
+2025-02,BRS Principal,ATLAS-301,Early Termination Visit,2
+2025-02,BRS Principal,ATLAS-301,Phone Call 1,12
+2025-02,BRS Principal,ATLAS-301,Screening,23
+2025-02,BRS Principal,ATLAS-301,Unscheduled Visit,11
+2025-02,BRS Principal,ATLAS-301,Visit 1,28
+2025-02,BRS Principal,ATLAS-301,Visit 2,19
+2025-02,BRS Principal,ATLAS-301,Visit 3,37
+2025-02,BRS Principal,EMBER-404,Enrollment Visit,9
+2025-02,BRS Principal,EMBER-404,Illness Visit,1
+2025-02,BRS Principal,EMBER-404,Weekly Remote Contact,59
+2025-02,CMB Central,IRIS-012,Single Visit,22
+2025-02,CMB Movil,IRIS-012,Single Visit,8
+2025-02,DUN Central,DUNE-110,Final Visit,19
+2025-02,DUN Central,DUNE-110,Screening,19
+2025-02,DUN Central,DUNE-110,Visit 1,25
+2025-02,DUN Central,DUNE-110,Visit 2,17
+2025-02,DUN Central,DUNE-110,Visit 3,20
+2025-03,ALB Centro,ATLAS-301,AE Follow-up,20
+2025-03,ALB Centro,ATLAS-301,Data Query Resolution,192
+2025-03,ALB Centro,ATLAS-301,Early Termination Visit,5
+2025-03,ALB Centro,ATLAS-301,Phone Call 1,38
+2025-03,ALB Centro,ATLAS-301,Screening,49
+2025-03,ALB Centro,ATLAS-301,Unscheduled Visit,36
+2025-03,ALB Centro,ATLAS-301,Visit 1,46
+2025-03,ALB Centro,ATLAS-301,Visit 2,61
+2025-03,ALB Centro,ATLAS-301,Visit 3,59
+2025-03,ALB Centro,ATLAS-301,Visit 4,23
+2025-03,ALB Centro,CORAL-205,Maternal Screening,10
+2025-03,ALB Centro,CORAL-205,Maternal Visit 1,12
+2025-03,ALB Centro,CORAL-205,Maternal Visit 2,12
+2025-03,ALB Centro,HARBOR-330,Extension Day 1,8
+2025-03,ALB Centro,HARBOR-330,Screening,15
+2025-03,ALB Centro,HARBOR-330,Visit 1,17
+2025-03,ALB Centro,HARBOR-330,Visit 2,13
+2025-03,ALB Centro,HARBOR-330,Visit 3,12
+2025-03,ALB Norte,ATLAS-301,AE Follow-up,8
+2025-03,ALB Norte,ATLAS-301,Data Query Resolution,80
+2025-03,ALB Norte,ATLAS-301,Early Termination Visit,1
+2025-03,ALB Norte,ATLAS-301,Phone Call 1,31
+2025-03,ALB Norte,ATLAS-301,Screening,21
+2025-03,ALB Norte,ATLAS-301,Unscheduled Visit,15
+2025-03,ALB Norte,ATLAS-301,Visit 1,25
+2025-03,ALB Norte,ATLAS-301,Visit 2,23
+2025-03,ALB Norte,ATLAS-301,Visit 3,27
+2025-03,ALB Norte,ATLAS-301,Visit 4,13
+2025-03,ALB Norte,CORAL-205,Maternal Screening,4
+2025-03,ALB Norte,CORAL-205,Maternal Visit 1,6
+2025-03,ALB Norte,CORAL-205,Maternal Visit 2,1
+2025-03,ALB Norte,HARBOR-330,Extension Day 1,3
+2025-03,ALB Norte,HARBOR-330,Screening,9
+2025-03,ALB Norte,HARBOR-330,Visit 1,10
+2025-03,ALB Norte,HARBOR-330,Visit 2,11
+2025-03,ALB Norte,HARBOR-330,Visit 3,6
+2025-03,BRS Principal,ATLAS-301,AE Follow-up,6
+2025-03,BRS Principal,ATLAS-301,Data Query Resolution,77
+2025-03,BRS Principal,ATLAS-301,Early Termination Visit,1
+2025-03,BRS Principal,ATLAS-301,Phone Call 1,20
+2025-03,BRS Principal,ATLAS-301,Screening,28
+2025-03,BRS Principal,ATLAS-301,Unscheduled Visit,14
+2025-03,BRS Principal,ATLAS-301,Visit 1,24
+2025-03,BRS Principal,ATLAS-301,Visit 2,28
+2025-03,BRS Principal,ATLAS-301,Visit 3,34
+2025-03,BRS Principal,EMBER-404,Enrollment Visit,5
+2025-03,BRS Principal,EMBER-404,Illness Visit,3
+2025-03,BRS Principal,EMBER-404,Month 6 Visit,2
+2025-03,BRS Principal,EMBER-404,Weekly Remote Contact,101
+2025-03,BRS Principal,KESTREL-207,Screening,5
+2025-03,BRS Principal,KESTREL-207,Unscheduled Visit,1
+2025-03,BRS Principal,KESTREL-207,Visit 1,9
+2025-03,CMB Central,IRIS-012,Single Visit,16
+2025-03,CMB Movil,EMBER-404,Weekly Remote Contact,1
+2025-03,CMB Movil,IRIS-012,Single Visit,4
+2025-03,DUN Central,DUNE-110,Final Visit,22
+2025-03,DUN Central,DUNE-110,Screening,16
+2025-03,DUN Central,DUNE-110,Visit 1,28
+2025-03,DUN Central,DUNE-110,Visit 2,21
+2025-03,DUN Central,DUNE-110,Visit 3,18
+2025-04,ALB Centro,ATLAS-301,AE Follow-up,29
+2025-04,ALB Centro,ATLAS-301,Data Query Resolution,219
+2025-04,ALB Centro,ATLAS-301,Early Termination Visit,9
+2025-04,ALB Centro,ATLAS-301,Phone Call 1,43
+2025-04,ALB Centro,ATLAS-301,Screening,50
+2025-04,ALB Centro,ATLAS-301,Unscheduled Visit,39
+2025-04,ALB Centro,ATLAS-301,Visit 1,63
+2025-04,ALB Centro,ATLAS-301,Visit 2,59
+2025-04,ALB Centro,ATLAS-301,Visit 3,54
+2025-04,ALB Centro,ATLAS-301,Visit 4,40
+2025-04,ALB Centro,CORAL-205,Delivery Visit,9
+2025-04,ALB Centro,CORAL-205,Infant Visit 1 (Birth),11
+2025-04,ALB Centro,CORAL-205,Maternal Screening,19
+2025-04,ALB Centro,CORAL-205,Maternal Visit 1,19
+2025-04,ALB Centro,CORAL-205,Maternal Visit 2,15
+2025-04,ALB Centro,HARBOR-330,Extension Day 1,7
+2025-04,ALB Centro,HARBOR-330,Screening,11
+2025-04,ALB Centro,HARBOR-330,Visit 1,14
+2025-04,ALB Centro,HARBOR-330,Visit 2,8
+2025-04,ALB Centro,HARBOR-330,Visit 3,8
+2025-04,ALB Norte,ATLAS-301,AE Follow-up,10
+2025-04,ALB Norte,ATLAS-301,Data Query Resolution,93
+2025-04,ALB Norte,ATLAS-301,Early Termination Visit,2
+2025-04,ALB Norte,ATLAS-301,Phone Call 1,29
+2025-04,ALB Norte,ATLAS-301,Screening,29
+2025-04,ALB Norte,ATLAS-301,Unscheduled Visit,6
+2025-04,ALB Norte,ATLAS-301,Visit 1,34
+2025-04,ALB Norte,ATLAS-301,Visit 2,25
+2025-04,ALB Norte,ATLAS-301,Visit 3,28
+2025-04,ALB Norte,ATLAS-301,Visit 4,21
+2025-04,ALB Norte,CORAL-205,Delivery Visit,4
+2025-04,ALB Norte,CORAL-205,Infant Visit 1 (Birth),4
+2025-04,ALB Norte,CORAL-205,Maternal Screening,12
+2025-04,ALB Norte,CORAL-205,Maternal Visit 1,6
+2025-04,ALB Norte,CORAL-205,Maternal Visit 2,9
+2025-04,ALB Norte,HARBOR-330,Extension Day 1,1
+2025-04,ALB Norte,HARBOR-330,Screening,9
+2025-04,ALB Norte,HARBOR-330,Visit 1,5
+2025-04,ALB Norte,HARBOR-330,Visit 2,4
+2025-04,ALB Norte,HARBOR-330,Visit 3,6
+2025-04,BRS Principal,ATLAS-301,AE Follow-up,9
+2025-04,BRS Principal,ATLAS-301,Data Query Resolution,81
+2025-04,BRS Principal,ATLAS-301,Early Termination Visit,3
+2025-04,BRS Principal,ATLAS-301,Phone Call 1,32
+2025-04,BRS Principal,ATLAS-301,Screening,26
+2025-04,BRS Principal,ATLAS-301,Unscheduled Visit,14
+2025-04,BRS Principal,ATLAS-301,Visit 1,32
+2025-04,BRS Principal,ATLAS-301,Visit 2,26
+2025-04,BRS Principal,ATLAS-301,Visit 3,16
+2025-04,BRS Principal,EMBER-404,Enrollment Visit,6
+2025-04,BRS Principal,EMBER-404,Illness Visit,4
+2025-04,BRS Principal,EMBER-404,Month 6 Visit,1
+2025-04,BRS Principal,EMBER-404,Weekly Remote Contact,120
+2025-04,BRS Principal,KESTREL-207,Screening,3
+2025-04,BRS Principal,KESTREL-207,Visit 1,3
+2025-04,BRS Principal,KESTREL-207,Visit 2,19
+2025-04,CMB Central,CORAL-205,Maternal Screening,3
+2025-04,CMB Central,CORAL-205,Maternal Visit 1,6
+2025-04,CMB Central,EMBER-404,Enrollment Visit,2
+2025-04,CMB Central,EMBER-404,Weekly Remote Contact,5
+2025-04,CMB Central,IRIS-012,Single Visit,40
+2025-04,CMB Movil,CORAL-205,Maternal Visit 1,2
+2025-04,CMB Movil,EMBER-404,Weekly Remote Contact,1
+2025-04,CMB Movil,IRIS-012,Single Visit,13
+2025-04,DUN Central,DUNE-110,Final Visit,16
+2025-04,DUN Central,DUNE-110,Screening,23
+2025-04,DUN Central,DUNE-110,Visit 1,24
+2025-04,DUN Central,DUNE-110,Visit 2,27
+2025-04,DUN Central,DUNE-110,Visit 3,11
+2025-05,ALB Centro,ATLAS-301,AE Follow-up,18
+2025-05,ALB Centro,ATLAS-301,Data Query Resolution,202
+2025-05,ALB Centro,ATLAS-301,Early Termination Visit,10
+2025-05,ALB Centro,ATLAS-301,Phone Call 1,58
+2025-05,ALB Centro,ATLAS-301,Screening,60
+2025-05,ALB Centro,ATLAS-301,Unscheduled Visit,27
+2025-05,ALB Centro,ATLAS-301,Visit 1,68
+2025-05,ALB Centro,ATLAS-301,Visit 2,44
+2025-05,ALB Centro,ATLAS-301,Visit 3,58
+2025-05,ALB Centro,ATLAS-301,Visit 4,56
+2025-05,ALB Centro,CORAL-205,Delivery Visit,6
+2025-05,ALB Centro,CORAL-205,Infant Visit 1 (Birth),9
+2025-05,ALB Centro,CORAL-205,Maternal Screening,17
+2025-05,ALB Centro,CORAL-205,Maternal Visit 1,22
+2025-05,ALB Centro,CORAL-205,Maternal Visit 2,21
+2025-05,ALB Centro,HARBOR-330,Extension Day 1,7
+2025-05,ALB Centro,HARBOR-330,Screening,12
+2025-05,ALB Centro,HARBOR-330,Visit 1,11
+2025-05,ALB Centro,HARBOR-330,Visit 2,15
+2025-05,ALB Centro,HARBOR-330,Visit 3,12
+2025-05,ALB Norte,ATLAS-301,AE Follow-up,11
+2025-05,ALB Norte,ATLAS-301,Data Query Resolution,113
+2025-05,ALB Norte,ATLAS-301,Early Termination Visit,2
+2025-05,ALB Norte,ATLAS-301,Phone Call 1,21
+2025-05,ALB Norte,ATLAS-301,Screening,28
+2025-05,ALB Norte,ATLAS-301,Unscheduled Visit,15
+2025-05,ALB Norte,ATLAS-301,Visit 1,19
+2025-05,ALB Norte,ATLAS-301,Visit 2,18
+2025-05,ALB Norte,ATLAS-301,Visit 3,32
+2025-05,ALB Norte,ATLAS-301,Visit 4,35
+2025-05,ALB Norte,CORAL-205,Delivery Visit,5
+2025-05,ALB Norte,CORAL-205,Infant Visit 1 (Birth),6
+2025-05,ALB Norte,CORAL-205,Maternal Screening,9
+2025-05,ALB Norte,CORAL-205,Maternal Visit 1,11
+2025-05,ALB Norte,CORAL-205,Maternal Visit 2,3
+2025-05,ALB Norte,HARBOR-330,Extension Day 1,4
+2025-05,ALB Norte,HARBOR-330,Screening,2
+2025-05,ALB Norte,HARBOR-330,Visit 1,4
+2025-05,ALB Norte,HARBOR-330,Visit 2,6
+2025-05,ALB Norte,HARBOR-330,Visit 3,6
+2025-05,BRS Principal,ATLAS-301,AE Follow-up,12
+2025-05,BRS Principal,ATLAS-301,Data Query Resolution,104
+2025-05,BRS Principal,ATLAS-301,Early Termination Visit,2
+2025-05,BRS Principal,ATLAS-301,Phone Call 1,21
+2025-05,BRS Principal,ATLAS-301,Screening,16
+2025-05,BRS Principal,ATLAS-301,Unscheduled Visit,5
+2025-05,BRS Principal,ATLAS-301,Visit 1,21
+2025-05,BRS Principal,ATLAS-301,Visit 2,19
+2025-05,BRS Principal,ATLAS-301,Visit 3,16
+2025-05,BRS Principal,EMBER-404,Enrollment Visit,5
+2025-05,BRS Principal,EMBER-404,Illness Visit,2
+2025-05,BRS Principal,EMBER-404,Month 6 Visit,5
+2025-05,BRS Principal,EMBER-404,Weekly Remote Contact,119
+2025-05,BRS Principal,KESTREL-207,Screening,8
+2025-05,BRS Principal,KESTREL-207,Unscheduled Visit,1
+2025-05,BRS Principal,KESTREL-207,Visit 1,9
+2025-05,BRS Principal,KESTREL-207,Visit 2,8
+2025-05,CMB Central,CORAL-205,Maternal Screening,5
+2025-05,CMB Central,CORAL-205,Maternal Visit 1,12
+2025-05,CMB Central,CORAL-205,Maternal Visit 2,3
+2025-05,CMB Central,EMBER-404,Enrollment Visit,5
+2025-05,CMB Central,EMBER-404,Weekly Remote Contact,15
+2025-05,CMB Central,IRIS-012,Single Visit,40
+2025-05,CMB Movil,CORAL-205,Maternal Screening,1
+2025-05,CMB Movil,CORAL-205,Maternal Visit 1,2
+2025-05,CMB Movil,CORAL-205,Maternal Visit 2,3
+2025-05,CMB Movil,EMBER-404,Enrollment Visit,3
+2025-05,CMB Movil,EMBER-404,Weekly Remote Contact,2
+2025-05,CMB Movil,IRIS-012,Single Visit,9
+2025-05,DUN Central,DUNE-110,Final Visit,29
+2025-05,DUN Central,DUNE-110,Screening,22
+2025-05,DUN Central,DUNE-110,Visit 1,20
+2025-05,DUN Central,DUNE-110,Visit 2,23
+2025-05,DUN Central,DUNE-110,Visit 3,14
+2025-06,ALB Centro,ATLAS-301,AE Follow-up,15
+2025-06,ALB Centro,ATLAS-301,Data Query Resolution,246
+2025-06,ALB Centro,ATLAS-301,Early Termination Visit,6
+2025-06,ALB Centro,ATLAS-301,Phone Call 1,43
+2025-06,ALB Centro,ATLAS-301,Screening,51
+2025-06,ALB Centro,ATLAS-301,Unscheduled Visit,27
+2025-06,ALB Centro,ATLAS-301,Visit 1,38
+2025-06,ALB Centro,ATLAS-301,Visit 2,53
+2025-06,ALB Centro,ATLAS-301,Visit 3,42
+2025-06,ALB Centro,ATLAS-301,Visit 4,34
+2025-06,ALB Centro,CORAL-205,Delivery Visit,13
+2025-06,ALB Centro,CORAL-205,Infant Visit 1 (Birth),16
+2025-06,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),7
+2025-06,ALB Centro,CORAL-205,Maternal Screening,22
+2025-06,ALB Centro,CORAL-205,Maternal Visit 1,29
+2025-06,ALB Centro,CORAL-205,Maternal Visit 2,16
+2025-06,ALB Centro,HARBOR-330,Extension Day 1,6
+2025-06,ALB Centro,HARBOR-330,Screening,14
+2025-06,ALB Centro,HARBOR-330,Visit 1,16
+2025-06,ALB Centro,HARBOR-330,Visit 2,13
+2025-06,ALB Centro,HARBOR-330,Visit 3,4
+2025-06,ALB Centro,LUMEN-118,Screening,3
+2025-06,ALB Centro,LUMEN-118,Visit 1,5
+2025-06,ALB Norte,ATLAS-301,AE Follow-up,6
+2025-06,ALB Norte,ATLAS-301,Data Query Resolution,95
+2025-06,ALB Norte,ATLAS-301,Early Termination Visit,3
+2025-06,ALB Norte,ATLAS-301,Phone Call 1,22
+2025-06,ALB Norte,ATLAS-301,Screening,23
+2025-06,ALB Norte,ATLAS-301,Unscheduled Visit,25
+2025-06,ALB Norte,ATLAS-301,Visit 1,30
+2025-06,ALB Norte,ATLAS-301,Visit 2,14
+2025-06,ALB Norte,ATLAS-301,Visit 3,23
+2025-06,ALB Norte,ATLAS-301,Visit 4,25
+2025-06,ALB Norte,CORAL-205,Delivery Visit,5
+2025-06,ALB Norte,CORAL-205,Infant Visit 1 (Birth),4
+2025-06,ALB Norte,CORAL-205,Maternal Screening,11
+2025-06,ALB Norte,CORAL-205,Maternal Visit 1,13
+2025-06,ALB Norte,CORAL-205,Maternal Visit 2,9
+2025-06,ALB Norte,HARBOR-330,Extension Day 1,7
+2025-06,ALB Norte,HARBOR-330,Screening,8
+2025-06,ALB Norte,HARBOR-330,Visit 1,6
+2025-06,ALB Norte,HARBOR-330,Visit 2,4
+2025-06,ALB Norte,HARBOR-330,Visit 3,3
+2025-06,ALB Norte,LUMEN-118,Screening,1
+2025-06,ALB Norte,LUMEN-118,Visit 1,2
+2025-06,BRS Principal,ATLAS-301,AE Follow-up,10
+2025-06,BRS Principal,ATLAS-301,Data Query Resolution,98
+2025-06,BRS Principal,ATLAS-301,Early Termination Visit,1
+2025-06,BRS Principal,ATLAS-301,Phone Call 1,24
+2025-06,BRS Principal,ATLAS-301,Screening,25
+2025-06,BRS Principal,ATLAS-301,Unscheduled Visit,15
+2025-06,BRS Principal,ATLAS-301,Visit 1,26
+2025-06,BRS Principal,ATLAS-301,Visit 2,16
+2025-06,BRS Principal,ATLAS-301,Visit 3,21
+2025-06,BRS Principal,ATLAS-301,Visit 4,23
+2025-06,BRS Principal,EMBER-404,Enrollment Visit,2
+2025-06,BRS Principal,EMBER-404,Illness Visit,2
+2025-06,BRS Principal,EMBER-404,Month 6 Visit,3
+2025-06,BRS Principal,EMBER-404,Weekly Remote Contact,149
+2025-06,BRS Principal,KESTREL-207,Screening,13
+2025-06,BRS Principal,KESTREL-207,Unscheduled Visit,4
+2025-06,BRS Principal,KESTREL-207,Visit 1,12
+2025-06,BRS Principal,KESTREL-207,Visit 2,9
+2025-06,BRS Principal,KESTREL-207,Visit 3,9
+2025-06,CMB Central,CORAL-205,Maternal Screening,8
+2025-06,CMB Central,CORAL-205,Maternal Visit 1,16
+2025-06,CMB Central,CORAL-205,Maternal Visit 2,4
+2025-06,CMB Central,EMBER-404,Enrollment Visit,5
+2025-06,CMB Central,EMBER-404,Weekly Remote Contact,53
+2025-06,CMB Central,IRIS-012,Single Visit,28
+2025-06,CMB Movil,CORAL-205,Maternal Screening,10
+2025-06,CMB Movil,CORAL-205,Maternal Visit 1,7
+2025-06,CMB Movil,CORAL-205,Maternal Visit 2,1
+2025-06,CMB Movil,EMBER-404,Weekly Remote Contact,18
+2025-06,CMB Movil,IRIS-012,Single Visit,6
+2025-06,DUN Central,DUNE-110,Final Visit,13
+2025-06,DUN Central,DUNE-110,Screening,16
+2025-06,DUN Central,DUNE-110,Visit 1,9
+2025-06,DUN Central,DUNE-110,Visit 2,14
+2025-06,DUN Central,DUNE-110,Visit 3,19
+2025-07,ALB Centro,ATLAS-301,AE Follow-up,20
+2025-07,ALB Centro,ATLAS-301,Data Query Resolution,215
+2025-07,ALB Centro,ATLAS-301,Early Termination Visit,4
+2025-07,ALB Centro,ATLAS-301,Phone Call 1,47
+2025-07,ALB Centro,ATLAS-301,Screening,45
+2025-07,ALB Centro,ATLAS-301,Unscheduled Visit,29
+2025-07,ALB Centro,ATLAS-301,Visit 1,65
+2025-07,ALB Centro,ATLAS-301,Visit 2,49
+2025-07,ALB Centro,ATLAS-301,Visit 3,59
+2025-07,ALB Centro,ATLAS-301,Visit 4,42
+2025-07,ALB Centro,CORAL-205,Delivery Visit,15
+2025-07,ALB Centro,CORAL-205,Infant Visit 1 (Birth),16
+2025-07,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),9
+2025-07,ALB Centro,CORAL-205,Maternal Screening,11
+2025-07,ALB Centro,CORAL-205,Maternal Visit 1,14
+2025-07,ALB Centro,CORAL-205,Maternal Visit 2,23
+2025-07,ALB Centro,HARBOR-330,Extension Day 1,7
+2025-07,ALB Centro,HARBOR-330,Extension Month 6,4
+2025-07,ALB Centro,HARBOR-330,Screening,8
+2025-07,ALB Centro,HARBOR-330,Visit 1,12
+2025-07,ALB Centro,HARBOR-330,Visit 2,8
+2025-07,ALB Centro,HARBOR-330,Visit 3,15
+2025-07,ALB Centro,LUMEN-118,Screening,11
+2025-07,ALB Centro,LUMEN-118,Visit 1,20
+2025-07,ALB Centro,LUMEN-118,Visit 2,2
+2025-07,ALB Norte,ATLAS-301,AE Follow-up,6
+2025-07,ALB Norte,ATLAS-301,Data Query Resolution,84
+2025-07,ALB Norte,ATLAS-301,Early Termination Visit,2
+2025-07,ALB Norte,ATLAS-301,Phone Call 1,18
+2025-07,ALB Norte,ATLAS-301,Screening,17
+2025-07,ALB Norte,ATLAS-301,Unscheduled Visit,12
+2025-07,ALB Norte,ATLAS-301,Visit 1,24
+2025-07,ALB Norte,ATLAS-301,Visit 2,20
+2025-07,ALB Norte,ATLAS-301,Visit 3,24
+2025-07,ALB Norte,ATLAS-301,Visit 4,25
+2025-07,ALB Norte,CORAL-205,Delivery Visit,10
+2025-07,ALB Norte,CORAL-205,Infant Visit 1 (Birth),6
+2025-07,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),3
+2025-07,ALB Norte,CORAL-205,Maternal Screening,5
+2025-07,ALB Norte,CORAL-205,Maternal Visit 1,9
+2025-07,ALB Norte,CORAL-205,Maternal Visit 2,9
+2025-07,ALB Norte,HARBOR-330,Extension Day 1,1
+2025-07,ALB Norte,HARBOR-330,Screening,4
+2025-07,ALB Norte,HARBOR-330,Visit 1,2
+2025-07,ALB Norte,HARBOR-330,Visit 2,4
+2025-07,ALB Norte,HARBOR-330,Visit 3,4
+2025-07,ALB Norte,LUMEN-118,Screening,3
+2025-07,ALB Norte,LUMEN-118,Visit 1,9
+2025-07,BRS Principal,ATLAS-301,AE Follow-up,13
+2025-07,BRS Principal,ATLAS-301,Data Query Resolution,107
+2025-07,BRS Principal,ATLAS-301,Early Termination Visit,2
+2025-07,BRS Principal,ATLAS-301,Phone Call 1,39
+2025-07,BRS Principal,ATLAS-301,Screening,34
+2025-07,BRS Principal,ATLAS-301,Unscheduled Visit,9
+2025-07,BRS Principal,ATLAS-301,Visit 1,36
+2025-07,BRS Principal,ATLAS-301,Visit 2,19
+2025-07,BRS Principal,ATLAS-301,Visit 3,25
+2025-07,BRS Principal,ATLAS-301,Visit 4,13
+2025-07,BRS Principal,EMBER-404,Enrollment Visit,9
+2025-07,BRS Principal,EMBER-404,Illness Visit,1
+2025-07,BRS Principal,EMBER-404,Month 6 Visit,2
+2025-07,BRS Principal,EMBER-404,Weekly Remote Contact,183
+2025-07,BRS Principal,KESTREL-207,Screening,12
+2025-07,BRS Principal,KESTREL-207,Unscheduled Visit,1
+2025-07,BRS Principal,KESTREL-207,Visit 1,16
+2025-07,BRS Principal,KESTREL-207,Visit 2,12
+2025-07,BRS Principal,KESTREL-207,Visit 3,1
+2025-07,CMB Central,CORAL-205,Delivery Visit,3
+2025-07,CMB Central,CORAL-205,Infant Visit 1 (Birth),6
+2025-07,CMB Central,CORAL-205,Maternal Screening,19
+2025-07,CMB Central,CORAL-205,Maternal Visit 1,16
+2025-07,CMB Central,CORAL-205,Maternal Visit 2,12
+2025-07,CMB Central,EMBER-404,Enrollment Visit,5
+2025-07,CMB Central,EMBER-404,Illness Visit,3
+2025-07,CMB Central,EMBER-404,Weekly Remote Contact,74
+2025-07,CMB Central,IRIS-012,Single Visit,39
+2025-07,CMB Movil,CORAL-205,Delivery Visit,1
+2025-07,CMB Movil,CORAL-205,Infant Visit 1 (Birth),1
+2025-07,CMB Movil,CORAL-205,Maternal Screening,3
+2025-07,CMB Movil,CORAL-205,Maternal Visit 1,1
+2025-07,CMB Movil,CORAL-205,Maternal Visit 2,4
+2025-07,CMB Movil,EMBER-404,Enrollment Visit,2
+2025-07,CMB Movil,EMBER-404,Weekly Remote Contact,17
+2025-07,CMB Movil,IRIS-012,Single Visit,10
+2025-07,DUN Central,DUNE-110,Final Visit,25
+2025-07,DUN Central,DUNE-110,Screening,22
+2025-07,DUN Central,DUNE-110,Visit 1,18
+2025-07,DUN Central,DUNE-110,Visit 2,16
+2025-07,DUN Central,DUNE-110,Visit 3,24
+2025-08,ALB Centro,ATLAS-301,AE Follow-up,15
+2025-08,ALB Centro,ATLAS-301,Data Query Resolution,220
+2025-08,ALB Centro,ATLAS-301,Early Termination Visit,6
+2025-08,ALB Centro,ATLAS-301,Phone Call 1,63
+2025-08,ALB Centro,ATLAS-301,Screening,51
+2025-08,ALB Centro,ATLAS-301,Unscheduled Visit,35
+2025-08,ALB Centro,ATLAS-301,Visit 1,56
+2025-08,ALB Centro,ATLAS-301,Visit 2,43
+2025-08,ALB Centro,ATLAS-301,Visit 3,53
+2025-08,ALB Centro,ATLAS-301,Visit 4,55
+2025-08,ALB Centro,CORAL-205,Delivery Visit,14
+2025-08,ALB Centro,CORAL-205,Infant Visit 1 (Birth),17
+2025-08,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),8
+2025-08,ALB Centro,CORAL-205,Maternal Screening,27
+2025-08,ALB Centro,CORAL-205,Maternal Visit 1,18
+2025-08,ALB Centro,CORAL-205,Maternal Visit 2,14
+2025-08,ALB Centro,HARBOR-330,Extension Day 1,7
+2025-08,ALB Centro,HARBOR-330,Extension Month 6,10
+2025-08,ALB Centro,HARBOR-330,Screening,13
+2025-08,ALB Centro,HARBOR-330,Visit 1,10
+2025-08,ALB Centro,HARBOR-330,Visit 2,17
+2025-08,ALB Centro,HARBOR-330,Visit 3,13
+2025-08,ALB Centro,LUMEN-118,Screening,18
+2025-08,ALB Centro,LUMEN-118,Visit 1,8
+2025-08,ALB Centro,LUMEN-118,Visit 2,10
+2025-08,ALB Norte,ATLAS-301,AE Follow-up,5
+2025-08,ALB Norte,ATLAS-301,Data Query Resolution,76
+2025-08,ALB Norte,ATLAS-301,Early Termination Visit,4
+2025-08,ALB Norte,ATLAS-301,Phone Call 1,21
+2025-08,ALB Norte,ATLAS-301,Screening,16
+2025-08,ALB Norte,ATLAS-301,Unscheduled Visit,14
+2025-08,ALB Norte,ATLAS-301,Visit 1,21
+2025-08,ALB Norte,ATLAS-301,Visit 2,20
+2025-08,ALB Norte,ATLAS-301,Visit 3,16
+2025-08,ALB Norte,ATLAS-301,Visit 4,17
+2025-08,ALB Norte,CORAL-205,Delivery Visit,4
+2025-08,ALB Norte,CORAL-205,Infant Visit 1 (Birth),6
+2025-08,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),2
+2025-08,ALB Norte,CORAL-205,Maternal Screening,10
+2025-08,ALB Norte,CORAL-205,Maternal Visit 1,5
+2025-08,ALB Norte,CORAL-205,Maternal Visit 2,7
+2025-08,ALB Norte,HARBOR-330,Extension Day 1,3
+2025-08,ALB Norte,HARBOR-330,Screening,6
+2025-08,ALB Norte,HARBOR-330,Visit 1,6
+2025-08,ALB Norte,HARBOR-330,Visit 2,7
+2025-08,ALB Norte,HARBOR-330,Visit 3,9
+2025-08,ALB Norte,LUMEN-118,Screening,9
+2025-08,ALB Norte,LUMEN-118,Visit 1,11
+2025-08,ALB Norte,LUMEN-118,Visit 2,11
+2025-08,BRS Principal,ATLAS-301,AE Follow-up,6
+2025-08,BRS Principal,ATLAS-301,Data Query Resolution,109
+2025-08,BRS Principal,ATLAS-301,Early Termination Visit,1
+2025-08,BRS Principal,ATLAS-301,Phone Call 1,25
+2025-08,BRS Principal,ATLAS-301,Screening,49
+2025-08,BRS Principal,ATLAS-301,Unscheduled Visit,14
+2025-08,BRS Principal,ATLAS-301,Visit 1,40
+2025-08,BRS Principal,ATLAS-301,Visit 2,37
+2025-08,BRS Principal,ATLAS-301,Visit 3,27
+2025-08,BRS Principal,ATLAS-301,Visit 4,28
+2025-08,BRS Principal,EMBER-404,Enrollment Visit,6
+2025-08,BRS Principal,EMBER-404,Illness Visit,4
+2025-08,BRS Principal,EMBER-404,Month 6 Visit,6
+2025-08,BRS Principal,EMBER-404,Weekly Remote Contact,187
+2025-08,BRS Principal,KESTREL-207,Screening,13
+2025-08,BRS Principal,KESTREL-207,Unscheduled Visit,4
+2025-08,BRS Principal,KESTREL-207,Visit 1,9
+2025-08,BRS Principal,KESTREL-207,Visit 2,15
+2025-08,BRS Principal,KESTREL-207,Visit 3,7
+2025-08,CMB Central,CORAL-205,Delivery Visit,3
+2025-08,CMB Central,CORAL-205,Infant Visit 1 (Birth),8
+2025-08,CMB Central,CORAL-205,Maternal Screening,8
+2025-08,CMB Central,CORAL-205,Maternal Visit 1,5
+2025-08,CMB Central,CORAL-205,Maternal Visit 2,8
+2025-08,CMB Central,EMBER-404,Enrollment Visit,1
+2025-08,CMB Central,EMBER-404,Illness Visit,2
+2025-08,CMB Central,EMBER-404,Month 6 Visit,1
+2025-08,CMB Central,EMBER-404,Weekly Remote Contact,84
+2025-08,CMB Central,IRIS-012,Single Visit,28
+2025-08,CMB Movil,CORAL-205,Maternal Visit 1,1
+2025-08,CMB Movil,CORAL-205,Maternal Visit 2,2
+2025-08,CMB Movil,EMBER-404,Enrollment Visit,3
+2025-08,CMB Movil,EMBER-404,Weekly Remote Contact,19
+2025-08,CMB Movil,IRIS-012,Single Visit,7
+2025-08,DUN Central,DUNE-110,Final Visit,13
+2025-08,DUN Central,DUNE-110,Screening,30
+2025-08,DUN Central,DUNE-110,Visit 1,30
+2025-08,DUN Central,DUNE-110,Visit 2,24
+2025-08,DUN Central,DUNE-110,Visit 3,14
+2025-09,ALB Centro,ATLAS-301,AE Follow-up,19
+2025-09,ALB Centro,ATLAS-301,Data Query Resolution,238
+2025-09,ALB Centro,ATLAS-301,Early Termination Visit,6
+2025-09,ALB Centro,ATLAS-301,Phone Call 1,34
+2025-09,ALB Centro,ATLAS-301,Screening,51
+2025-09,ALB Centro,ATLAS-301,Unscheduled Visit,25
+2025-09,ALB Centro,ATLAS-301,Visit 1,59
+2025-09,ALB Centro,ATLAS-301,Visit 2,54
+2025-09,ALB Centro,ATLAS-301,Visit 3,39
+2025-09,ALB Centro,ATLAS-301,Visit 4,41
+2025-09,ALB Centro,CORAL-205,Delivery Visit,23
+2025-09,ALB Centro,CORAL-205,Infant Visit 1 (Birth),18
+2025-09,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),16
+2025-09,ALB Centro,CORAL-205,Maternal Screening,16
+2025-09,ALB Centro,CORAL-205,Maternal Visit 1,19
+2025-09,ALB Centro,CORAL-205,Maternal Visit 2,27
+2025-09,ALB Centro,HARBOR-330,Extension Day 1,12
+2025-09,ALB Centro,HARBOR-330,Extension Month 6,11
+2025-09,ALB Centro,HARBOR-330,Screening,13
+2025-09,ALB Centro,HARBOR-330,Visit 1,15
+2025-09,ALB Centro,HARBOR-330,Visit 2,14
+2025-09,ALB Centro,HARBOR-330,Visit 3,18
+2025-09,ALB Centro,LUMEN-118,Screening,14
+2025-09,ALB Centro,LUMEN-118,Visit 1,18
+2025-09,ALB Centro,LUMEN-118,Visit 2,17
+2025-09,ALB Norte,ATLAS-301,AE Follow-up,5
+2025-09,ALB Norte,ATLAS-301,Data Query Resolution,98
+2025-09,ALB Norte,ATLAS-301,Early Termination Visit,4
+2025-09,ALB Norte,ATLAS-301,Phone Call 1,16
+2025-09,ALB Norte,ATLAS-301,Screening,32
+2025-09,ALB Norte,ATLAS-301,Unscheduled Visit,10
+2025-09,ALB Norte,ATLAS-301,Visit 1,21
+2025-09,ALB Norte,ATLAS-301,Visit 2,23
+2025-09,ALB Norte,ATLAS-301,Visit 3,18
+2025-09,ALB Norte,ATLAS-301,Visit 4,23
+2025-09,ALB Norte,CORAL-205,Delivery Visit,9
+2025-09,ALB Norte,CORAL-205,Infant Visit 1 (Birth),13
+2025-09,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),8
+2025-09,ALB Norte,CORAL-205,Maternal Screening,9
+2025-09,ALB Norte,CORAL-205,Maternal Visit 1,6
+2025-09,ALB Norte,CORAL-205,Maternal Visit 2,9
+2025-09,ALB Norte,HARBOR-330,Extension Day 1,3
+2025-09,ALB Norte,HARBOR-330,Extension Month 6,2
+2025-09,ALB Norte,HARBOR-330,Screening,7
+2025-09,ALB Norte,HARBOR-330,Visit 1,10
+2025-09,ALB Norte,HARBOR-330,Visit 2,3
+2025-09,ALB Norte,HARBOR-330,Visit 3,6
+2025-09,ALB Norte,LUMEN-118,Screening,8
+2025-09,ALB Norte,LUMEN-118,Visit 1,8
+2025-09,ALB Norte,LUMEN-118,Visit 2,5
+2025-09,BRS Principal,ATLAS-301,AE Follow-up,11
+2025-09,BRS Principal,ATLAS-301,Data Query Resolution,111
+2025-09,BRS Principal,ATLAS-301,Early Termination Visit,1
+2025-09,BRS Principal,ATLAS-301,Phone Call 1,15
+2025-09,BRS Principal,ATLAS-301,Screening,29
+2025-09,BRS Principal,ATLAS-301,Unscheduled Visit,15
+2025-09,BRS Principal,ATLAS-301,Visit 1,20
+2025-09,BRS Principal,ATLAS-301,Visit 2,43
+2025-09,BRS Principal,ATLAS-301,Visit 3,28
+2025-09,BRS Principal,ATLAS-301,Visit 4,22
+2025-09,BRS Principal,EMBER-404,Enrollment Visit,2
+2025-09,BRS Principal,EMBER-404,Final Visit,2
+2025-09,BRS Principal,EMBER-404,Illness Visit,2
+2025-09,BRS Principal,EMBER-404,Month 6 Visit,2
+2025-09,BRS Principal,EMBER-404,Weekly Remote Contact,197
+2025-09,BRS Principal,KESTREL-207,Final Visit,8
+2025-09,BRS Principal,KESTREL-207,Screening,10
+2025-09,BRS Principal,KESTREL-207,Unscheduled Visit,6
+2025-09,BRS Principal,KESTREL-207,Visit 1,15
+2025-09,BRS Principal,KESTREL-207,Visit 2,18
+2025-09,BRS Principal,KESTREL-207,Visit 3,11
+2025-09,CMB Central,CORAL-205,Delivery Visit,23
+2025-09,CMB Central,CORAL-205,Infant Visit 1 (Birth),20
+2025-09,CMB Central,CORAL-205,Infant Visit 2 (Month 2),4
+2025-09,CMB Central,CORAL-205,Maternal Screening,6
+2025-09,CMB Central,CORAL-205,Maternal Visit 1,3
+2025-09,CMB Central,CORAL-205,Maternal Visit 2,3
+2025-09,CMB Central,EMBER-404,Enrollment Visit,3
+2025-09,CMB Central,EMBER-404,Illness Visit,2
+2025-09,CMB Central,EMBER-404,Month 6 Visit,1
+2025-09,CMB Central,EMBER-404,Weekly Remote Contact,104
+2025-09,CMB Central,IRIS-012,Single Visit,30
+2025-09,CMB Movil,CORAL-205,Delivery Visit,6
+2025-09,CMB Movil,CORAL-205,Infant Visit 1 (Birth),2
+2025-09,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),1
+2025-09,CMB Movil,CORAL-205,Maternal Screening,2
+2025-09,CMB Movil,CORAL-205,Maternal Visit 1,1
+2025-09,CMB Movil,CORAL-205,Maternal Visit 2,1
+2025-09,CMB Movil,EMBER-404,Enrollment Visit,1
+2025-09,CMB Movil,EMBER-404,Weekly Remote Contact,26
+2025-09,CMB Movil,IRIS-012,Single Visit,14
+2025-09,DUN Central,DUNE-110,Final Visit,23
+2025-09,DUN Central,DUNE-110,Screening,23
+2025-09,DUN Central,DUNE-110,Visit 1,19
+2025-09,DUN Central,DUNE-110,Visit 2,26
+2025-09,DUN Central,DUNE-110,Visit 3,15
+2025-10,ALB Centro,ATLAS-301,AE Follow-up,16
+2025-10,ALB Centro,ATLAS-301,Data Query Resolution,234
+2025-10,ALB Centro,ATLAS-301,Early Termination Visit,8
+2025-10,ALB Centro,ATLAS-301,Phone Call 1,41
+2025-10,ALB Centro,ATLAS-301,Screening,64
+2025-10,ALB Centro,ATLAS-301,Unscheduled Visit,30
+2025-10,ALB Centro,ATLAS-301,Visit 1,64
+2025-10,ALB Centro,ATLAS-301,Visit 2,56
+2025-10,ALB Centro,ATLAS-301,Visit 3,51
+2025-10,ALB Centro,ATLAS-301,Visit 4,48
+2025-10,ALB Centro,CORAL-205,Delivery Visit,11
+2025-10,ALB Centro,CORAL-205,Infant Visit 1 (Birth),12
+2025-10,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),26
+2025-10,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),4
+2025-10,ALB Centro,CORAL-205,Maternal Screening,12
+2025-10,ALB Centro,CORAL-205,Maternal Visit 1,18
+2025-10,ALB Centro,CORAL-205,Maternal Visit 2,26
+2025-10,ALB Centro,HARBOR-330,Extension Day 1,5
+2025-10,ALB Centro,HARBOR-330,Extension Month 6,6
+2025-10,ALB Centro,HARBOR-330,Screening,23
+2025-10,ALB Centro,HARBOR-330,Visit 1,15
+2025-10,ALB Centro,HARBOR-330,Visit 2,18
+2025-10,ALB Centro,HARBOR-330,Visit 3,12
+2025-10,ALB Centro,LUMEN-118,Screening,18
+2025-10,ALB Centro,LUMEN-118,Visit 1,22
+2025-10,ALB Centro,LUMEN-118,Visit 2,10
+2025-10,ALB Norte,ATLAS-301,AE Follow-up,11
+2025-10,ALB Norte,ATLAS-301,Data Query Resolution,101
+2025-10,ALB Norte,ATLAS-301,Early Termination Visit,2
+2025-10,ALB Norte,ATLAS-301,Phone Call 1,18
+2025-10,ALB Norte,ATLAS-301,Screening,20
+2025-10,ALB Norte,ATLAS-301,Unscheduled Visit,8
+2025-10,ALB Norte,ATLAS-301,Visit 1,24
+2025-10,ALB Norte,ATLAS-301,Visit 2,16
+2025-10,ALB Norte,ATLAS-301,Visit 3,17
+2025-10,ALB Norte,ATLAS-301,Visit 4,26
+2025-10,ALB Norte,CORAL-205,Delivery Visit,1
+2025-10,ALB Norte,CORAL-205,Infant Visit 1 (Birth),9
+2025-10,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),5
+2025-10,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),5
+2025-10,ALB Norte,CORAL-205,Maternal Screening,12
+2025-10,ALB Norte,CORAL-205,Maternal Visit 1,7
+2025-10,ALB Norte,CORAL-205,Maternal Visit 2,7
+2025-10,ALB Norte,HARBOR-330,Extension Month 6,2
+2025-10,ALB Norte,HARBOR-330,Screening,9
+2025-10,ALB Norte,HARBOR-330,Visit 1,11
+2025-10,ALB Norte,HARBOR-330,Visit 2,12
+2025-10,ALB Norte,HARBOR-330,Visit 3,3
+2025-10,ALB Norte,LUMEN-118,Screening,7
+2025-10,ALB Norte,LUMEN-118,Visit 1,6
+2025-10,ALB Norte,LUMEN-118,Visit 2,6
+2025-10,BRS Principal,ATLAS-301,AE Follow-up,9
+2025-10,BRS Principal,ATLAS-301,Data Query Resolution,119
+2025-10,BRS Principal,ATLAS-301,Early Termination Visit,3
+2025-10,BRS Principal,ATLAS-301,Phone Call 1,30
+2025-10,BRS Principal,ATLAS-301,Screening,21
+2025-10,BRS Principal,ATLAS-301,Unscheduled Visit,17
+2025-10,BRS Principal,ATLAS-301,Visit 1,12
+2025-10,BRS Principal,ATLAS-301,Visit 2,23
+2025-10,BRS Principal,ATLAS-301,Visit 3,25
+2025-10,BRS Principal,ATLAS-301,Visit 4,27
+2025-10,BRS Principal,EMBER-404,Enrollment Visit,3
+2025-10,BRS Principal,EMBER-404,Final Visit,3
+2025-10,BRS Principal,EMBER-404,Illness Visit,2
+2025-10,BRS Principal,EMBER-404,Month 6 Visit,7
+2025-10,BRS Principal,EMBER-404,Weekly Remote Contact,228
+2025-10,BRS Principal,KESTREL-207,Final Visit,3
+2025-10,BRS Principal,KESTREL-207,Screening,10
+2025-10,BRS Principal,KESTREL-207,Unscheduled Visit,2
+2025-10,BRS Principal,KESTREL-207,Visit 1,12
+2025-10,BRS Principal,KESTREL-207,Visit 2,10
+2025-10,BRS Principal,KESTREL-207,Visit 3,10
+2025-10,CMB Central,CORAL-205,Delivery Visit,16
+2025-10,CMB Central,CORAL-205,Infant Visit 1 (Birth),7
+2025-10,CMB Central,CORAL-205,Infant Visit 2 (Month 2),1
+2025-10,CMB Central,CORAL-205,Maternal Screening,11
+2025-10,CMB Central,CORAL-205,Maternal Visit 1,12
+2025-10,CMB Central,CORAL-205,Maternal Visit 2,4
+2025-10,CMB Central,EMBER-404,Enrollment Visit,2
+2025-10,CMB Central,EMBER-404,Month 6 Visit,3
+2025-10,CMB Central,EMBER-404,Weekly Remote Contact,139
+2025-10,CMB Movil,CORAL-205,Delivery Visit,3
+2025-10,CMB Movil,CORAL-205,Infant Visit 1 (Birth),1
+2025-10,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),1
+2025-10,CMB Movil,CORAL-205,Maternal Visit 1,2
+2025-10,CMB Movil,CORAL-205,Maternal Visit 2,1
+2025-10,CMB Movil,EMBER-404,Enrollment Visit,1
+2025-10,CMB Movil,EMBER-404,Weekly Remote Contact,33
+2025-10,DUN Central,DUNE-110,Final Visit,17
+2025-10,DUN Central,DUNE-110,Screening,26
+2025-10,DUN Central,DUNE-110,Visit 1,33
+2025-10,DUN Central,DUNE-110,Visit 2,20
+2025-10,DUN Central,DUNE-110,Visit 3,14
+2025-11,ALB Centro,ATLAS-301,AE Follow-up,25
+2025-11,ALB Centro,ATLAS-301,Data Query Resolution,226
+2025-11,ALB Centro,ATLAS-301,Early Termination Visit,6
+2025-11,ALB Centro,ATLAS-301,Phone Call 1,49
+2025-11,ALB Centro,ATLAS-301,Screening,51
+2025-11,ALB Centro,ATLAS-301,Unscheduled Visit,30
+2025-11,ALB Centro,ATLAS-301,Visit 1,46
+2025-11,ALB Centro,ATLAS-301,Visit 2,52
+2025-11,ALB Centro,ATLAS-301,Visit 3,51
+2025-11,ALB Centro,ATLAS-301,Visit 4,48
+2025-11,ALB Centro,CORAL-205,Delivery Visit,23
+2025-11,ALB Centro,CORAL-205,Infant Visit 1 (Birth),13
+2025-11,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),28
+2025-11,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),7
+2025-11,ALB Centro,CORAL-205,Maternal Screening,12
+2025-11,ALB Centro,CORAL-205,Maternal Visit 1,23
+2025-11,ALB Centro,CORAL-205,Maternal Visit 2,11
+2025-11,ALB Centro,HARBOR-330,Extension Day 1,9
+2025-11,ALB Centro,HARBOR-330,Extension Month 6,8
+2025-11,ALB Centro,HARBOR-330,Screening,16
+2025-11,ALB Centro,HARBOR-330,Visit 1,10
+2025-11,ALB Centro,HARBOR-330,Visit 2,16
+2025-11,ALB Centro,HARBOR-330,Visit 3,5
+2025-11,ALB Centro,LUMEN-118,Screening,15
+2025-11,ALB Centro,LUMEN-118,Visit 1,15
+2025-11,ALB Centro,LUMEN-118,Visit 2,27
+2025-11,ALB Norte,ATLAS-301,AE Follow-up,5
+2025-11,ALB Norte,ATLAS-301,Data Query Resolution,92
+2025-11,ALB Norte,ATLAS-301,Early Termination Visit,5
+2025-11,ALB Norte,ATLAS-301,Phone Call 1,21
+2025-11,ALB Norte,ATLAS-301,Screening,22
+2025-11,ALB Norte,ATLAS-301,Unscheduled Visit,10
+2025-11,ALB Norte,ATLAS-301,Visit 1,20
+2025-11,ALB Norte,ATLAS-301,Visit 2,24
+2025-11,ALB Norte,ATLAS-301,Visit 3,14
+2025-11,ALB Norte,ATLAS-301,Visit 4,27
+2025-11,ALB Norte,CORAL-205,Delivery Visit,9
+2025-11,ALB Norte,CORAL-205,Infant Visit 1 (Birth),6
+2025-11,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),6
+2025-11,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),2
+2025-11,ALB Norte,CORAL-205,Maternal Screening,4
+2025-11,ALB Norte,CORAL-205,Maternal Visit 1,4
+2025-11,ALB Norte,CORAL-205,Maternal Visit 2,5
+2025-11,ALB Norte,HARBOR-330,Extension Day 1,5
+2025-11,ALB Norte,HARBOR-330,Extension Month 6,3
+2025-11,ALB Norte,HARBOR-330,Screening,7
+2025-11,ALB Norte,HARBOR-330,Visit 1,7
+2025-11,ALB Norte,HARBOR-330,Visit 2,6
+2025-11,ALB Norte,HARBOR-330,Visit 3,6
+2025-11,ALB Norte,LUMEN-118,Screening,8
+2025-11,ALB Norte,LUMEN-118,Visit 1,2
+2025-11,ALB Norte,LUMEN-118,Visit 2,16
+2025-11,BRS Principal,ATLAS-301,AE Follow-up,8
+2025-11,BRS Principal,ATLAS-301,Data Query Resolution,101
+2025-11,BRS Principal,ATLAS-301,Phone Call 1,45
+2025-11,BRS Principal,ATLAS-301,Screening,32
+2025-11,BRS Principal,ATLAS-301,Unscheduled Visit,9
+2025-11,BRS Principal,ATLAS-301,Visit 1,35
+2025-11,BRS Principal,ATLAS-301,Visit 2,28
+2025-11,BRS Principal,ATLAS-301,Visit 3,30
+2025-11,BRS Principal,ATLAS-301,Visit 4,11
+2025-11,BRS Principal,EMBER-404,Enrollment Visit,8
+2025-11,BRS Principal,EMBER-404,Final Visit,12
+2025-11,BRS Principal,EMBER-404,Illness Visit,1
+2025-11,BRS Principal,EMBER-404,Month 6 Visit,4
+2025-11,BRS Principal,EMBER-404,Weekly Remote Contact,218
+2025-11,BRS Principal,KESTREL-207,Final Visit,13
+2025-11,BRS Principal,KESTREL-207,Screening,18
+2025-11,BRS Principal,KESTREL-207,Unscheduled Visit,10
+2025-11,BRS Principal,KESTREL-207,Visit 1,18
+2025-11,BRS Principal,KESTREL-207,Visit 2,13
+2025-11,BRS Principal,KESTREL-207,Visit 3,10
+2025-11,CMB Central,CORAL-205,Delivery Visit,4
+2025-11,CMB Central,CORAL-205,Infant Visit 1 (Birth),5
+2025-11,CMB Central,CORAL-205,Infant Visit 2 (Month 2),16
+2025-11,CMB Central,CORAL-205,Maternal Screening,13
+2025-11,CMB Central,CORAL-205,Maternal Visit 1,4
+2025-11,CMB Central,CORAL-205,Maternal Visit 2,9
+2025-11,CMB Central,EMBER-404,Enrollment Visit,4
+2025-11,CMB Central,EMBER-404,Illness Visit,1
+2025-11,CMB Central,EMBER-404,Month 6 Visit,12
+2025-11,CMB Central,EMBER-404,Weekly Remote Contact,104
+2025-11,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),3
+2025-11,CMB Movil,CORAL-205,Maternal Screening,2
+2025-11,CMB Movil,CORAL-205,Maternal Visit 1,2
+2025-11,CMB Movil,CORAL-205,Maternal Visit 2,5
+2025-11,CMB Movil,EMBER-404,Enrollment Visit,1
+2025-11,CMB Movil,EMBER-404,Weekly Remote Contact,33
+2025-11,DUN Central,DUNE-110,Final Visit,16
+2025-11,DUN Central,DUNE-110,Screening,27
+2025-11,DUN Central,DUNE-110,Visit 1,19
+2025-11,DUN Central,DUNE-110,Visit 2,24
+2025-11,DUN Central,DUNE-110,Visit 3,26
+2025-12,ALB Centro,ATLAS-301,AE Follow-up,23
+2025-12,ALB Centro,ATLAS-301,Data Query Resolution,230
+2025-12,ALB Centro,ATLAS-301,Early Termination Visit,4
+2025-12,ALB Centro,ATLAS-301,Phone Call 1,64
+2025-12,ALB Centro,ATLAS-301,Screening,59
+2025-12,ALB Centro,ATLAS-301,Unscheduled Visit,34
+2025-12,ALB Centro,ATLAS-301,Visit 1,42
+2025-12,ALB Centro,ATLAS-301,Visit 2,59
+2025-12,ALB Centro,ATLAS-301,Visit 3,41
+2025-12,ALB Centro,ATLAS-301,Visit 4,55
+2025-12,ALB Centro,CORAL-205,Delivery Visit,21
+2025-12,ALB Centro,CORAL-205,Infant Visit 1 (Birth),18
+2025-12,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),13
+2025-12,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),11
+2025-12,ALB Centro,CORAL-205,Maternal Screening,16
+2025-12,ALB Centro,CORAL-205,Maternal Visit 1,17
+2025-12,ALB Centro,CORAL-205,Maternal Visit 2,10
+2025-12,ALB Centro,HARBOR-330,Extension Day 1,8
+2025-12,ALB Centro,HARBOR-330,Extension Month 6,12
+2025-12,ALB Centro,HARBOR-330,Screening,15
+2025-12,ALB Centro,HARBOR-330,Visit 1,9
+2025-12,ALB Centro,HARBOR-330,Visit 2,12
+2025-12,ALB Centro,HARBOR-330,Visit 3,14
+2025-12,ALB Centro,LUMEN-118,Screening,15
+2025-12,ALB Centro,LUMEN-118,Visit 1,13
+2025-12,ALB Centro,LUMEN-118,Visit 2,15
+2025-12,ALB Centro,LUMEN-118,Visit 3,5
+2025-12,ALB Norte,ATLAS-301,AE Follow-up,3
+2025-12,ALB Norte,ATLAS-301,Data Query Resolution,88
+2025-12,ALB Norte,ATLAS-301,Early Termination Visit,3
+2025-12,ALB Norte,ATLAS-301,Phone Call 1,33
+2025-12,ALB Norte,ATLAS-301,Screening,22
+2025-12,ALB Norte,ATLAS-301,Unscheduled Visit,14
+2025-12,ALB Norte,ATLAS-301,Visit 1,14
+2025-12,ALB Norte,ATLAS-301,Visit 2,22
+2025-12,ALB Norte,ATLAS-301,Visit 3,18
+2025-12,ALB Norte,ATLAS-301,Visit 4,18
+2025-12,ALB Norte,CORAL-205,Delivery Visit,11
+2025-12,ALB Norte,CORAL-205,Infant Visit 1 (Birth),4
+2025-12,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),7
+2025-12,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),8
+2025-12,ALB Norte,CORAL-205,Maternal Screening,6
+2025-12,ALB Norte,CORAL-205,Maternal Visit 1,7
+2025-12,ALB Norte,CORAL-205,Maternal Visit 2,5
+2025-12,ALB Norte,HARBOR-330,Extension Day 1,3
+2025-12,ALB Norte,HARBOR-330,Extension Month 6,2
+2025-12,ALB Norte,HARBOR-330,Screening,4
+2025-12,ALB Norte,HARBOR-330,Visit 1,4
+2025-12,ALB Norte,HARBOR-330,Visit 2,4
+2025-12,ALB Norte,HARBOR-330,Visit 3,3
+2025-12,ALB Norte,LUMEN-118,Screening,6
+2025-12,ALB Norte,LUMEN-118,Visit 1,8
+2025-12,ALB Norte,LUMEN-118,Visit 2,3
+2025-12,BRS Principal,ATLAS-301,AE Follow-up,13
+2025-12,BRS Principal,ATLAS-301,Data Query Resolution,114
+2025-12,BRS Principal,ATLAS-301,Early Termination Visit,2
+2025-12,BRS Principal,ATLAS-301,Phone Call 1,17
+2025-12,BRS Principal,ATLAS-301,Screening,21
+2025-12,BRS Principal,ATLAS-301,Unscheduled Visit,15
+2025-12,BRS Principal,ATLAS-301,Visit 1,33
+2025-12,BRS Principal,ATLAS-301,Visit 2,24
+2025-12,BRS Principal,ATLAS-301,Visit 3,21
+2025-12,BRS Principal,ATLAS-301,Visit 4,13
+2025-12,BRS Principal,EMBER-404,Enrollment Visit,1
+2025-12,BRS Principal,EMBER-404,Final Visit,3
+2025-12,BRS Principal,EMBER-404,Illness Visit,8
+2025-12,BRS Principal,EMBER-404,Month 6 Visit,6
+2025-12,BRS Principal,EMBER-404,Weekly Remote Contact,213
+2025-12,BRS Principal,KESTREL-207,Final Visit,16
+2025-12,BRS Principal,KESTREL-207,Screening,10
+2025-12,BRS Principal,KESTREL-207,Unscheduled Visit,6
+2025-12,BRS Principal,KESTREL-207,Visit 1,14
+2025-12,BRS Principal,KESTREL-207,Visit 2,10
+2025-12,BRS Principal,KESTREL-207,Visit 3,15
+2025-12,CMB Central,CORAL-205,Delivery Visit,6
+2025-12,CMB Central,CORAL-205,Infant Visit 1 (Birth),3
+2025-12,CMB Central,CORAL-205,Infant Visit 2 (Month 2),15
+2025-12,CMB Central,CORAL-205,Maternal Screening,7
+2025-12,CMB Central,CORAL-205,Maternal Visit 1,11
+2025-12,CMB Central,CORAL-205,Maternal Visit 2,4
+2025-12,CMB Central,EMBER-404,Enrollment Visit,2
+2025-12,CMB Central,EMBER-404,Illness Visit,2
+2025-12,CMB Central,EMBER-404,Month 6 Visit,1
+2025-12,CMB Central,EMBER-404,Weekly Remote Contact,138
+2025-12,CMB Movil,CORAL-205,Delivery Visit,4
+2025-12,CMB Movil,CORAL-205,Infant Visit 1 (Birth),1
+2025-12,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),2
+2025-12,CMB Movil,CORAL-205,Maternal Screening,6
+2025-12,CMB Movil,CORAL-205,Maternal Visit 1,1
+2025-12,CMB Movil,CORAL-205,Maternal Visit 2,1
+2025-12,CMB Movil,EMBER-404,Illness Visit,1
+2025-12,CMB Movil,EMBER-404,Weekly Remote Contact,30
+2025-12,DUN Central,DUNE-110,Final Visit,19
+2025-12,DUN Central,DUNE-110,Screening,8
+2025-12,DUN Central,DUNE-110,Visit 1,10
+2025-12,DUN Central,DUNE-110,Visit 2,12
+2025-12,DUN Central,DUNE-110,Visit 3,24
+2026-01,ALB Centro,ATLAS-301,AE Follow-up,22
+2026-01,ALB Centro,ATLAS-301,Data Query Resolution,207
+2026-01,ALB Centro,ATLAS-301,Early Termination Visit,6
+2026-01,ALB Centro,ATLAS-301,Phone Call 1,58
+2026-01,ALB Centro,ATLAS-301,Screening,52
+2026-01,ALB Centro,ATLAS-301,Unscheduled Visit,34
+2026-01,ALB Centro,ATLAS-301,Visit 1,42
+2026-01,ALB Centro,ATLAS-301,Visit 2,49
+2026-01,ALB Centro,ATLAS-301,Visit 3,43
+2026-01,ALB Centro,ATLAS-301,Visit 4,43
+2026-01,ALB Centro,CORAL-205,Delivery Visit,13
+2026-01,ALB Centro,CORAL-205,Infant Visit 1 (Birth),13
+2026-01,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),18
+2026-01,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),19
+2026-01,ALB Centro,CORAL-205,Maternal Screening,14
+2026-01,ALB Centro,CORAL-205,Maternal Visit 1,12
+2026-01,ALB Centro,CORAL-205,Maternal Visit 2,20
+2026-01,ALB Centro,HARBOR-330,Extension Day 1,5
+2026-01,ALB Centro,HARBOR-330,Extension Month 6,6
+2026-01,ALB Centro,HARBOR-330,Screening,13
+2026-01,ALB Centro,HARBOR-330,Visit 1,10
+2026-01,ALB Centro,HARBOR-330,Visit 2,20
+2026-01,ALB Centro,HARBOR-330,Visit 3,10
+2026-01,ALB Centro,LUMEN-118,Screening,12
+2026-01,ALB Centro,LUMEN-118,Visit 1,14
+2026-01,ALB Centro,LUMEN-118,Visit 2,12
+2026-01,ALB Centro,LUMEN-118,Visit 3,7
+2026-01,ALB Norte,ATLAS-301,AE Follow-up,6
+2026-01,ALB Norte,ATLAS-301,Data Query Resolution,88
+2026-01,ALB Norte,ATLAS-301,Early Termination Visit,5
+2026-01,ALB Norte,ATLAS-301,Phone Call 1,22
+2026-01,ALB Norte,ATLAS-301,Screening,19
+2026-01,ALB Norte,ATLAS-301,Unscheduled Visit,13
+2026-01,ALB Norte,ATLAS-301,Visit 1,17
+2026-01,ALB Norte,ATLAS-301,Visit 2,10
+2026-01,ALB Norte,ATLAS-301,Visit 3,20
+2026-01,ALB Norte,ATLAS-301,Visit 4,12
+2026-01,ALB Norte,CORAL-205,Delivery Visit,8
+2026-01,ALB Norte,CORAL-205,Infant Visit 1 (Birth),6
+2026-01,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),5
+2026-01,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),10
+2026-01,ALB Norte,CORAL-205,Maternal Screening,5
+2026-01,ALB Norte,CORAL-205,Maternal Visit 1,7
+2026-01,ALB Norte,CORAL-205,Maternal Visit 2,6
+2026-01,ALB Norte,HARBOR-330,Extension Day 1,6
+2026-01,ALB Norte,HARBOR-330,Extension End,2
+2026-01,ALB Norte,HARBOR-330,Extension Month 6,2
+2026-01,ALB Norte,HARBOR-330,Screening,4
+2026-01,ALB Norte,HARBOR-330,Visit 1,3
+2026-01,ALB Norte,HARBOR-330,Visit 2,6
+2026-01,ALB Norte,HARBOR-330,Visit 3,2
+2026-01,ALB Norte,LUMEN-118,Screening,7
+2026-01,ALB Norte,LUMEN-118,Visit 1,5
+2026-01,ALB Norte,LUMEN-118,Visit 2,8
+2026-01,ALB Norte,LUMEN-118,Visit 3,7
+2026-01,BRS Principal,ATLAS-301,AE Follow-up,9
+2026-01,BRS Principal,ATLAS-301,Data Query Resolution,123
+2026-01,BRS Principal,ATLAS-301,Early Termination Visit,5
+2026-01,BRS Principal,ATLAS-301,Phone Call 1,26
+2026-01,BRS Principal,ATLAS-301,Screening,24
+2026-01,BRS Principal,ATLAS-301,Unscheduled Visit,16
+2026-01,BRS Principal,ATLAS-301,Visit 1,25
+2026-01,BRS Principal,ATLAS-301,Visit 2,20
+2026-01,BRS Principal,ATLAS-301,Visit 3,16
+2026-01,BRS Principal,ATLAS-301,Visit 4,22
+2026-01,BRS Principal,EMBER-404,Enrollment Visit,6
+2026-01,BRS Principal,EMBER-404,Illness Visit,2
+2026-01,BRS Principal,EMBER-404,Month 6 Visit,4
+2026-01,BRS Principal,EMBER-404,Weekly Remote Contact,225
+2026-01,BRS Principal,KESTREL-207,Final Visit,17
+2026-01,BRS Principal,KESTREL-207,Screening,19
+2026-01,BRS Principal,KESTREL-207,Unscheduled Visit,5
+2026-01,BRS Principal,KESTREL-207,Visit 1,6
+2026-01,BRS Principal,KESTREL-207,Visit 2,16
+2026-01,BRS Principal,KESTREL-207,Visit 3,9
+2026-01,CMB Central,CORAL-205,Delivery Visit,10
+2026-01,CMB Central,CORAL-205,Infant Visit 1 (Birth),17
+2026-01,CMB Central,CORAL-205,Infant Visit 2 (Month 2),4
+2026-01,CMB Central,CORAL-205,Infant Visit 3 (Month 6),6
+2026-01,CMB Central,CORAL-205,Maternal Screening,10
+2026-01,CMB Central,CORAL-205,Maternal Visit 1,3
+2026-01,CMB Central,CORAL-205,Maternal Visit 2,9
+2026-01,CMB Central,EMBER-404,Enrollment Visit,2
+2026-01,CMB Central,EMBER-404,Illness Visit,2
+2026-01,CMB Central,EMBER-404,Month 6 Visit,7
+2026-01,CMB Central,EMBER-404,Weekly Remote Contact,153
+2026-01,CMB Movil,CORAL-205,Delivery Visit,4
+2026-01,CMB Movil,CORAL-205,Infant Visit 1 (Birth),2
+2026-01,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),2
+2026-01,CMB Movil,CORAL-205,Maternal Screening,4
+2026-01,CMB Movil,CORAL-205,Maternal Visit 1,2
+2026-01,CMB Movil,CORAL-205,Maternal Visit 2,2
+2026-01,CMB Movil,EMBER-404,Weekly Remote Contact,41
+2026-01,DUN Central,DUNE-110,Final Visit,16
+2026-01,DUN Central,DUNE-110,Screening,18
+2026-01,DUN Central,DUNE-110,Visit 1,25
+2026-01,DUN Central,DUNE-110,Visit 2,15
+2026-01,DUN Central,DUNE-110,Visit 3,30
+2026-02,ALB Centro,ATLAS-301,AE Follow-up,17
+2026-02,ALB Centro,ATLAS-301,Data Query Resolution,198
+2026-02,ALB Centro,ATLAS-301,Early Termination Visit,9
+2026-02,ALB Centro,ATLAS-301,Phone Call 1,41
+2026-02,ALB Centro,ATLAS-301,Screening,60
+2026-02,ALB Centro,ATLAS-301,Unscheduled Visit,28
+2026-02,ALB Centro,ATLAS-301,Visit 1,64
+2026-02,ALB Centro,ATLAS-301,Visit 2,51
+2026-02,ALB Centro,ATLAS-301,Visit 3,55
+2026-02,ALB Centro,ATLAS-301,Visit 4,43
+2026-02,ALB Centro,CORAL-205,Delivery Visit,12
+2026-02,ALB Centro,CORAL-205,Infant Visit 1 (Birth),13
+2026-02,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),17
+2026-02,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),15
+2026-02,ALB Centro,CORAL-205,Maternal Screening,19
+2026-02,ALB Centro,CORAL-205,Maternal Visit 1,32
+2026-02,ALB Centro,CORAL-205,Maternal Visit 2,22
+2026-02,ALB Centro,HARBOR-330,Extension Day 1,6
+2026-02,ALB Centro,HARBOR-330,Extension End,3
+2026-02,ALB Centro,HARBOR-330,Extension Month 6,5
+2026-02,ALB Centro,HARBOR-330,Screening,17
+2026-02,ALB Centro,HARBOR-330,Visit 1,9
+2026-02,ALB Centro,HARBOR-330,Visit 2,10
+2026-02,ALB Centro,HARBOR-330,Visit 3,11
+2026-02,ALB Centro,LUMEN-118,Screening,15
+2026-02,ALB Centro,LUMEN-118,Visit 1,13
+2026-02,ALB Centro,LUMEN-118,Visit 2,16
+2026-02,ALB Centro,LUMEN-118,Visit 3,22
+2026-02,ALB Norte,ATLAS-301,AE Follow-up,10
+2026-02,ALB Norte,ATLAS-301,Data Query Resolution,98
+2026-02,ALB Norte,ATLAS-301,Early Termination Visit,5
+2026-02,ALB Norte,ATLAS-301,Phone Call 1,20
+2026-02,ALB Norte,ATLAS-301,Screening,27
+2026-02,ALB Norte,ATLAS-301,Unscheduled Visit,12
+2026-02,ALB Norte,ATLAS-301,Visit 1,30
+2026-02,ALB Norte,ATLAS-301,Visit 2,17
+2026-02,ALB Norte,ATLAS-301,Visit 3,30
+2026-02,ALB Norte,ATLAS-301,Visit 4,27
+2026-02,ALB Norte,CORAL-205,Delivery Visit,5
+2026-02,ALB Norte,CORAL-205,Infant Visit 1 (Birth),4
+2026-02,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),8
+2026-02,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),11
+2026-02,ALB Norte,CORAL-205,Maternal Screening,8
+2026-02,ALB Norte,CORAL-205,Maternal Visit 1,10
+2026-02,ALB Norte,CORAL-205,Maternal Visit 2,9
+2026-02,ALB Norte,HARBOR-330,Extension Day 1,3
+2026-02,ALB Norte,HARBOR-330,Extension End,3
+2026-02,ALB Norte,HARBOR-330,Extension Month 6,2
+2026-02,ALB Norte,HARBOR-330,Screening,11
+2026-02,ALB Norte,HARBOR-330,Visit 1,5
+2026-02,ALB Norte,HARBOR-330,Visit 2,5
+2026-02,ALB Norte,HARBOR-330,Visit 3,5
+2026-02,ALB Norte,LUMEN-118,Screening,4
+2026-02,ALB Norte,LUMEN-118,Visit 1,4
+2026-02,ALB Norte,LUMEN-118,Visit 2,1
+2026-02,ALB Norte,LUMEN-118,Visit 3,4
+2026-02,BRS Principal,ATLAS-301,AE Follow-up,11
+2026-02,BRS Principal,ATLAS-301,Data Query Resolution,119
+2026-02,BRS Principal,ATLAS-301,Early Termination Visit,4
+2026-02,BRS Principal,ATLAS-301,Phone Call 1,33
+2026-02,BRS Principal,ATLAS-301,Screening,15
+2026-02,BRS Principal,ATLAS-301,Unscheduled Visit,18
+2026-02,BRS Principal,ATLAS-301,Visit 1,18
+2026-02,BRS Principal,ATLAS-301,Visit 2,35
+2026-02,BRS Principal,ATLAS-301,Visit 3,27
+2026-02,BRS Principal,ATLAS-301,Visit 4,23
+2026-02,BRS Principal,EMBER-404,Enrollment Visit,2
+2026-02,BRS Principal,EMBER-404,Final Visit,3
+2026-02,BRS Principal,EMBER-404,Illness Visit,5
+2026-02,BRS Principal,EMBER-404,Month 6 Visit,3
+2026-02,BRS Principal,EMBER-404,Weekly Remote Contact,227
+2026-02,BRS Principal,KESTREL-207,Final Visit,16
+2026-02,BRS Principal,KESTREL-207,Screening,12
+2026-02,BRS Principal,KESTREL-207,Unscheduled Visit,7
+2026-02,BRS Principal,KESTREL-207,Visit 1,13
+2026-02,BRS Principal,KESTREL-207,Visit 2,12
+2026-02,BRS Principal,KESTREL-207,Visit 3,5
+2026-02,CMB Central,CORAL-205,Delivery Visit,5
+2026-02,CMB Central,CORAL-205,Infant Visit 1 (Birth),5
+2026-02,CMB Central,CORAL-205,Infant Visit 2 (Month 2),5
+2026-02,CMB Central,CORAL-205,Infant Visit 3 (Month 6),3
+2026-02,CMB Central,CORAL-205,Maternal Screening,7
+2026-02,CMB Central,CORAL-205,Maternal Visit 1,8
+2026-02,CMB Central,CORAL-205,Maternal Visit 2,8
+2026-02,CMB Central,EMBER-404,Enrollment Visit,2
+2026-02,CMB Central,EMBER-404,Illness Visit,2
+2026-02,CMB Central,EMBER-404,Month 6 Visit,5
+2026-02,CMB Central,EMBER-404,Weekly Remote Contact,133
+2026-02,CMB Movil,CORAL-205,Delivery Visit,1
+2026-02,CMB Movil,CORAL-205,Infant Visit 1 (Birth),3
+2026-02,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),1
+2026-02,CMB Movil,CORAL-205,Infant Visit 3 (Month 6),2
+2026-02,CMB Movil,CORAL-205,Maternal Visit 2,3
+2026-02,CMB Movil,EMBER-404,Enrollment Visit,3
+2026-02,CMB Movil,EMBER-404,Illness Visit,1
+2026-02,CMB Movil,EMBER-404,Month 6 Visit,1
+2026-02,CMB Movil,EMBER-404,Weekly Remote Contact,43
+2026-02,DUN Central,DUNE-110,Final Visit,29
+2026-02,DUN Central,DUNE-110,Screening,25
+2026-02,DUN Central,DUNE-110,Visit 1,28
+2026-02,DUN Central,DUNE-110,Visit 2,20
+2026-02,DUN Central,DUNE-110,Visit 3,20
+2026-03,ALB Centro,ATLAS-301,AE Follow-up,20
+2026-03,ALB Centro,ATLAS-301,Data Query Resolution,208
+2026-03,ALB Centro,ATLAS-301,Early Termination Visit,6
+2026-03,ALB Centro,ATLAS-301,Phone Call 1,35
+2026-03,ALB Centro,ATLAS-301,Screening,46
+2026-03,ALB Centro,ATLAS-301,Unscheduled Visit,37
+2026-03,ALB Centro,ATLAS-301,Visit 1,50
+2026-03,ALB Centro,ATLAS-301,Visit 2,52
+2026-03,ALB Centro,ATLAS-301,Visit 3,48
+2026-03,ALB Centro,ATLAS-301,Visit 4,48
+2026-03,ALB Centro,CORAL-205,Delivery Visit,21
+2026-03,ALB Centro,CORAL-205,Infant Visit 1 (Birth),15
+2026-03,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),15
+2026-03,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),13
+2026-03,ALB Centro,CORAL-205,Maternal Screening,10
+2026-03,ALB Centro,CORAL-205,Maternal Visit 1,21
+2026-03,ALB Centro,CORAL-205,Maternal Visit 2,24
+2026-03,ALB Centro,HARBOR-330,Extension Day 1,9
+2026-03,ALB Centro,HARBOR-330,Extension End,8
+2026-03,ALB Centro,HARBOR-330,Extension Month 6,14
+2026-03,ALB Centro,HARBOR-330,Screening,17
+2026-03,ALB Centro,HARBOR-330,Visit 1,14
+2026-03,ALB Centro,HARBOR-330,Visit 2,10
+2026-03,ALB Centro,HARBOR-330,Visit 3,12
+2026-03,ALB Centro,LUMEN-118,Screening,19
+2026-03,ALB Centro,LUMEN-118,Visit 1,12
+2026-03,ALB Centro,LUMEN-118,Visit 2,21
+2026-03,ALB Centro,LUMEN-118,Visit 3,15
+2026-03,ALB Norte,ATLAS-301,AE Follow-up,8
+2026-03,ALB Norte,ATLAS-301,Data Query Resolution,106
+2026-03,ALB Norte,ATLAS-301,Early Termination Visit,2
+2026-03,ALB Norte,ATLAS-301,Phone Call 1,13
+2026-03,ALB Norte,ATLAS-301,Screening,25
+2026-03,ALB Norte,ATLAS-301,Unscheduled Visit,21
+2026-03,ALB Norte,ATLAS-301,Visit 1,27
+2026-03,ALB Norte,ATLAS-301,Visit 2,22
+2026-03,ALB Norte,ATLAS-301,Visit 3,25
+2026-03,ALB Norte,ATLAS-301,Visit 4,16
+2026-03,ALB Norte,CORAL-205,Delivery Visit,10
+2026-03,ALB Norte,CORAL-205,Infant Visit 1 (Birth),10
+2026-03,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),9
+2026-03,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),10
+2026-03,ALB Norte,CORAL-205,Maternal Screening,11
+2026-03,ALB Norte,CORAL-205,Maternal Visit 1,9
+2026-03,ALB Norte,CORAL-205,Maternal Visit 2,10
+2026-03,ALB Norte,HARBOR-330,Extension Day 1,2
+2026-03,ALB Norte,HARBOR-330,Extension End,5
+2026-03,ALB Norte,HARBOR-330,Extension Month 6,3
+2026-03,ALB Norte,HARBOR-330,Screening,4
+2026-03,ALB Norte,HARBOR-330,Visit 1,11
+2026-03,ALB Norte,HARBOR-330,Visit 2,6
+2026-03,ALB Norte,HARBOR-330,Visit 3,4
+2026-03,ALB Norte,LUMEN-118,Screening,10
+2026-03,ALB Norte,LUMEN-118,Visit 1,4
+2026-03,ALB Norte,LUMEN-118,Visit 2,9
+2026-03,ALB Norte,LUMEN-118,Visit 3,7
+2026-03,BRS Principal,ATLAS-301,AE Follow-up,6
+2026-03,BRS Principal,ATLAS-301,Data Query Resolution,114
+2026-03,BRS Principal,ATLAS-301,Early Termination Visit,4
+2026-03,BRS Principal,ATLAS-301,Phone Call 1,35
+2026-03,BRS Principal,ATLAS-301,Screening,38
+2026-03,BRS Principal,ATLAS-301,Unscheduled Visit,19
+2026-03,BRS Principal,ATLAS-301,Visit 1,25
+2026-03,BRS Principal,ATLAS-301,Visit 2,21
+2026-03,BRS Principal,ATLAS-301,Visit 3,31
+2026-03,BRS Principal,ATLAS-301,Visit 4,26
+2026-03,BRS Principal,EMBER-404,Enrollment Visit,6
+2026-03,BRS Principal,EMBER-404,Final Visit,4
+2026-03,BRS Principal,EMBER-404,Illness Visit,4
+2026-03,BRS Principal,EMBER-404,Month 6 Visit,4
+2026-03,BRS Principal,EMBER-404,Weekly Remote Contact,274
+2026-03,BRS Principal,KESTREL-207,Final Visit,11
+2026-03,BRS Principal,KESTREL-207,Screening,11
+2026-03,BRS Principal,KESTREL-207,Unscheduled Visit,2
+2026-03,BRS Principal,KESTREL-207,Visit 1,14
+2026-03,BRS Principal,KESTREL-207,Visit 2,15
+2026-03,BRS Principal,KESTREL-207,Visit 3,11
+2026-03,CMB Central,CORAL-205,Delivery Visit,9
+2026-03,CMB Central,CORAL-205,Infant Visit 1 (Birth),11
+2026-03,CMB Central,CORAL-205,Infant Visit 2 (Month 2),14
+2026-03,CMB Central,CORAL-205,Infant Visit 3 (Month 6),15
+2026-03,CMB Central,CORAL-205,Maternal Screening,3
+2026-03,CMB Central,CORAL-205,Maternal Visit 1,5
+2026-03,CMB Central,CORAL-205,Maternal Visit 2,9
+2026-03,CMB Central,EMBER-404,Enrollment Visit,2
+2026-03,CMB Central,EMBER-404,Final Visit,1
+2026-03,CMB Central,EMBER-404,Illness Visit,2
+2026-03,CMB Central,EMBER-404,Month 6 Visit,5
+2026-03,CMB Central,EMBER-404,Weekly Remote Contact,166
+2026-03,CMB Movil,CORAL-205,Delivery Visit,1
+2026-03,CMB Movil,CORAL-205,Infant Visit 1 (Birth),1
+2026-03,CMB Movil,CORAL-205,Infant Visit 3 (Month 6),4
+2026-03,CMB Movil,CORAL-205,Maternal Screening,1
+2026-03,CMB Movil,CORAL-205,Maternal Visit 2,2
+2026-03,CMB Movil,EMBER-404,Enrollment Visit,1
+2026-03,CMB Movil,EMBER-404,Illness Visit,1
+2026-03,CMB Movil,EMBER-404,Month 6 Visit,1
+2026-03,CMB Movil,EMBER-404,Weekly Remote Contact,32
+2026-03,DUN Central,DUNE-110,Final Visit,27
+2026-03,DUN Central,DUNE-110,Screening,24
+2026-03,DUN Central,DUNE-110,Visit 1,21
+2026-03,DUN Central,DUNE-110,Visit 2,21
+2026-03,DUN Central,DUNE-110,Visit 3,12
+2026-04,ALB Centro,ATLAS-301,AE Follow-up,21
+2026-04,ALB Centro,ATLAS-301,Data Query Resolution,240
+2026-04,ALB Centro,ATLAS-301,Early Termination Visit,4
+2026-04,ALB Centro,ATLAS-301,Phone Call 1,36
+2026-04,ALB Centro,ATLAS-301,Screening,52
+2026-04,ALB Centro,ATLAS-301,Unscheduled Visit,37
+2026-04,ALB Centro,ATLAS-301,Visit 1,54
+2026-04,ALB Centro,ATLAS-301,Visit 2,72
+2026-04,ALB Centro,ATLAS-301,Visit 3,60
+2026-04,ALB Centro,ATLAS-301,Visit 4,43
+2026-04,ALB Centro,CORAL-205,Delivery Visit,17
+2026-04,ALB Centro,CORAL-205,Infant Visit 1 (Birth),21
+2026-04,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),16
+2026-04,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),6
+2026-04,ALB Centro,CORAL-205,Infant Visit 4 (Month 12),6
+2026-04,ALB Centro,CORAL-205,Maternal Screening,14
+2026-04,ALB Centro,CORAL-205,Maternal Visit 1,10
+2026-04,ALB Centro,CORAL-205,Maternal Visit 2,22
+2026-04,ALB Centro,HARBOR-330,Extension Day 1,10
+2026-04,ALB Centro,HARBOR-330,Extension End,6
+2026-04,ALB Centro,HARBOR-330,Extension Month 6,7
+2026-04,ALB Centro,HARBOR-330,Screening,16
+2026-04,ALB Centro,HARBOR-330,Visit 1,12
+2026-04,ALB Centro,HARBOR-330,Visit 2,13
+2026-04,ALB Centro,HARBOR-330,Visit 3,11
+2026-04,ALB Centro,LUMEN-118,Screening,12
+2026-04,ALB Centro,LUMEN-118,Visit 1,13
+2026-04,ALB Centro,LUMEN-118,Visit 2,12
+2026-04,ALB Centro,LUMEN-118,Visit 3,19
+2026-04,ALB Norte,ATLAS-301,AE Follow-up,10
+2026-04,ALB Norte,ATLAS-301,Data Query Resolution,97
+2026-04,ALB Norte,ATLAS-301,Early Termination Visit,1
+2026-04,ALB Norte,ATLAS-301,Phone Call 1,8
+2026-04,ALB Norte,ATLAS-301,Screening,26
+2026-04,ALB Norte,ATLAS-301,Unscheduled Visit,13
+2026-04,ALB Norte,ATLAS-301,Visit 1,26
+2026-04,ALB Norte,ATLAS-301,Visit 2,28
+2026-04,ALB Norte,ATLAS-301,Visit 3,33
+2026-04,ALB Norte,ATLAS-301,Visit 4,16
+2026-04,ALB Norte,CORAL-205,Delivery Visit,5
+2026-04,ALB Norte,CORAL-205,Infant Visit 1 (Birth),6
+2026-04,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),3
+2026-04,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),9
+2026-04,ALB Norte,CORAL-205,Infant Visit 4 (Month 12),2
+2026-04,ALB Norte,CORAL-205,Maternal Screening,7
+2026-04,ALB Norte,CORAL-205,Maternal Visit 1,12
+2026-04,ALB Norte,CORAL-205,Maternal Visit 2,6
+2026-04,ALB Norte,HARBOR-330,Extension Day 1,4
+2026-04,ALB Norte,HARBOR-330,Extension End,1
+2026-04,ALB Norte,HARBOR-330,Extension Month 6,6
+2026-04,ALB Norte,HARBOR-330,Screening,7
+2026-04,ALB Norte,HARBOR-330,Visit 1,7
+2026-04,ALB Norte,HARBOR-330,Visit 2,9
+2026-04,ALB Norte,HARBOR-330,Visit 3,2
+2026-04,ALB Norte,LUMEN-118,Screening,6
+2026-04,ALB Norte,LUMEN-118,Visit 1,7
+2026-04,ALB Norte,LUMEN-118,Visit 2,5
+2026-04,ALB Norte,LUMEN-118,Visit 3,8
+2026-04,BRS Principal,ATLAS-301,AE Follow-up,11
+2026-04,BRS Principal,ATLAS-301,Data Query Resolution,128
+2026-04,BRS Principal,ATLAS-301,Early Termination Visit,3
+2026-04,BRS Principal,ATLAS-301,Phone Call 1,24
+2026-04,BRS Principal,ATLAS-301,Screening,27
+2026-04,BRS Principal,ATLAS-301,Unscheduled Visit,17
+2026-04,BRS Principal,ATLAS-301,Visit 1,24
+2026-04,BRS Principal,ATLAS-301,Visit 2,34
+2026-04,BRS Principal,ATLAS-301,Visit 3,18
+2026-04,BRS Principal,ATLAS-301,Visit 4,27
+2026-04,BRS Principal,EMBER-404,Enrollment Visit,5
+2026-04,BRS Principal,EMBER-404,Final Visit,7
+2026-04,BRS Principal,EMBER-404,Illness Visit,6
+2026-04,BRS Principal,EMBER-404,Month 6 Visit,4
+2026-04,BRS Principal,EMBER-404,Weekly Remote Contact,262
+2026-04,BRS Principal,KESTREL-207,Final Visit,16
+2026-04,BRS Principal,KESTREL-207,Unscheduled Visit,3
+2026-04,BRS Principal,KESTREL-207,Visit 2,25
+2026-04,BRS Principal,KESTREL-207,Visit 3,11
+2026-04,CMB Central,CORAL-205,Delivery Visit,8
+2026-04,CMB Central,CORAL-205,Infant Visit 1 (Birth),12
+2026-04,CMB Central,CORAL-205,Infant Visit 2 (Month 2),7
+2026-04,CMB Central,CORAL-205,Infant Visit 3 (Month 6),9
+2026-04,CMB Central,CORAL-205,Maternal Screening,11
+2026-04,CMB Central,CORAL-205,Maternal Visit 1,8
+2026-04,CMB Central,CORAL-205,Maternal Visit 2,3
+2026-04,CMB Central,EMBER-404,Final Visit,1
+2026-04,CMB Central,EMBER-404,Illness Visit,2
+2026-04,CMB Central,EMBER-404,Month 6 Visit,1
+2026-04,CMB Central,EMBER-404,Weekly Remote Contact,178
+2026-04,CMB Movil,CORAL-205,Delivery Visit,3
+2026-04,CMB Movil,CORAL-205,Infant Visit 1 (Birth),1
+2026-04,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),1
+2026-04,CMB Movil,CORAL-205,Infant Visit 3 (Month 6),3
+2026-04,CMB Movil,CORAL-205,Maternal Screening,1
+2026-04,CMB Movil,CORAL-205,Maternal Visit 1,2
+2026-04,CMB Movil,CORAL-205,Maternal Visit 2,1
+2026-04,CMB Movil,EMBER-404,Final Visit,1
+2026-04,CMB Movil,EMBER-404,Illness Visit,1
+2026-04,CMB Movil,EMBER-404,Weekly Remote Contact,34
+2026-04,DUN Central,DUNE-110,Final Visit,23
+2026-04,DUN Central,DUNE-110,Visit 2,23
+2026-04,DUN Central,DUNE-110,Visit 3,22
+2026-05,ALB Centro,ATLAS-301,AE Follow-up,22
+2026-05,ALB Centro,ATLAS-301,Data Query Resolution,225
+2026-05,ALB Centro,ATLAS-301,Early Termination Visit,3
+2026-05,ALB Centro,ATLAS-301,Phone Call 1,64
+2026-05,ALB Centro,ATLAS-301,Screening,41
+2026-05,ALB Centro,ATLAS-301,Unscheduled Visit,25
+2026-05,ALB Centro,ATLAS-301,Visit 1,54
+2026-05,ALB Centro,ATLAS-301,Visit 2,48
+2026-05,ALB Centro,ATLAS-301,Visit 3,52
+2026-05,ALB Centro,ATLAS-301,Visit 4,52
+2026-05,ALB Centro,CORAL-205,Delivery Visit,35
+2026-05,ALB Centro,CORAL-205,Infant Visit 1 (Birth),23
+2026-05,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),11
+2026-05,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),16
+2026-05,ALB Centro,CORAL-205,Infant Visit 4 (Month 12),5
+2026-05,ALB Centro,CORAL-205,Maternal Screening,11
+2026-05,ALB Centro,CORAL-205,Maternal Visit 1,19
+2026-05,ALB Centro,CORAL-205,Maternal Visit 2,14
+2026-05,ALB Centro,HARBOR-330,Extension Day 1,5
+2026-05,ALB Centro,HARBOR-330,Extension End,4
+2026-05,ALB Centro,HARBOR-330,Extension Month 6,5
+2026-05,ALB Centro,HARBOR-330,Screening,25
+2026-05,ALB Centro,HARBOR-330,Visit 1,20
+2026-05,ALB Centro,HARBOR-330,Visit 2,18
+2026-05,ALB Centro,HARBOR-330,Visit 3,18
+2026-05,ALB Centro,LUMEN-118,Screening,18
+2026-05,ALB Centro,LUMEN-118,Visit 1,17
+2026-05,ALB Centro,LUMEN-118,Visit 2,15
+2026-05,ALB Centro,LUMEN-118,Visit 3,10
+2026-05,ALB Norte,ATLAS-301,AE Follow-up,8
+2026-05,ALB Norte,ATLAS-301,Data Query Resolution,94
+2026-05,ALB Norte,ATLAS-301,Early Termination Visit,1
+2026-05,ALB Norte,ATLAS-301,Phone Call 1,25
+2026-05,ALB Norte,ATLAS-301,Screening,23
+2026-05,ALB Norte,ATLAS-301,Unscheduled Visit,4
+2026-05,ALB Norte,ATLAS-301,Visit 1,24
+2026-05,ALB Norte,ATLAS-301,Visit 2,24
+2026-05,ALB Norte,ATLAS-301,Visit 3,27
+2026-05,ALB Norte,ATLAS-301,Visit 4,21
+2026-05,ALB Norte,CORAL-205,Delivery Visit,7
+2026-05,ALB Norte,CORAL-205,Infant Visit 1 (Birth),5
+2026-05,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),7
+2026-05,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),4
+2026-05,ALB Norte,CORAL-205,Infant Visit 4 (Month 12),2
+2026-05,ALB Norte,CORAL-205,Maternal Screening,4
+2026-05,ALB Norte,CORAL-205,Maternal Visit 1,8
+2026-05,ALB Norte,CORAL-205,Maternal Visit 2,7
+2026-05,ALB Norte,HARBOR-330,Extension Day 1,1
+2026-05,ALB Norte,HARBOR-330,Extension Month 6,2
+2026-05,ALB Norte,HARBOR-330,Screening,8
+2026-05,ALB Norte,HARBOR-330,Visit 1,9
+2026-05,ALB Norte,HARBOR-330,Visit 2,3
+2026-05,ALB Norte,HARBOR-330,Visit 3,9
+2026-05,ALB Norte,LUMEN-118,Screening,6
+2026-05,ALB Norte,LUMEN-118,Visit 1,7
+2026-05,ALB Norte,LUMEN-118,Visit 2,5
+2026-05,ALB Norte,LUMEN-118,Visit 3,7
+2026-05,BRS Principal,ATLAS-301,AE Follow-up,7
+2026-05,BRS Principal,ATLAS-301,Data Query Resolution,118
+2026-05,BRS Principal,ATLAS-301,Early Termination Visit,4
+2026-05,BRS Principal,ATLAS-301,Phone Call 1,28
+2026-05,BRS Principal,ATLAS-301,Screening,38
+2026-05,BRS Principal,ATLAS-301,Unscheduled Visit,14
+2026-05,BRS Principal,ATLAS-301,Visit 1,29
+2026-05,BRS Principal,ATLAS-301,Visit 2,30
+2026-05,BRS Principal,ATLAS-301,Visit 3,26
+2026-05,BRS Principal,ATLAS-301,Visit 4,23
+2026-05,BRS Principal,EMBER-404,Enrollment Visit,5
+2026-05,BRS Principal,EMBER-404,Final Visit,6
+2026-05,BRS Principal,EMBER-404,Illness Visit,1
+2026-05,BRS Principal,EMBER-404,Month 6 Visit,5
+2026-05,BRS Principal,EMBER-404,Weekly Remote Contact,258
+2026-05,BRS Principal,KESTREL-207,Final Visit,19
+2026-05,BRS Principal,KESTREL-207,Unscheduled Visit,1
+2026-05,BRS Principal,KESTREL-207,Visit 3,16
+2026-05,CMB Central,CORAL-205,Delivery Visit,3
+2026-05,CMB Central,CORAL-205,Infant Visit 1 (Birth),12
+2026-05,CMB Central,CORAL-205,Infant Visit 2 (Month 2),15
+2026-05,CMB Central,CORAL-205,Infant Visit 3 (Month 6),6
+2026-05,CMB Central,CORAL-205,Maternal Screening,9
+2026-05,CMB Central,CORAL-205,Maternal Visit 1,11
+2026-05,CMB Central,CORAL-205,Maternal Visit 2,11
+2026-05,CMB Central,EMBER-404,Enrollment Visit,1
+2026-05,CMB Central,EMBER-404,Final Visit,9
+2026-05,CMB Central,EMBER-404,Illness Visit,3
+2026-05,CMB Central,EMBER-404,Month 6 Visit,4
+2026-05,CMB Central,EMBER-404,Weekly Remote Contact,122
+2026-05,CMB Movil,CORAL-205,Delivery Visit,1
+2026-05,CMB Movil,CORAL-205,Infant Visit 3 (Month 6),1
+2026-05,CMB Movil,CORAL-205,Maternal Visit 1,5
+2026-05,CMB Movil,CORAL-205,Maternal Visit 2,3
+2026-05,CMB Movil,EMBER-404,Final Visit,2
+2026-05,CMB Movil,EMBER-404,Illness Visit,1
+2026-05,CMB Movil,EMBER-404,Month 6 Visit,1
+2026-05,CMB Movil,EMBER-404,Weekly Remote Contact,45
+2026-05,CMB Temporal,EMBER-404,Weekly Remote Contact,30
+2026-05,DUN Central,DUNE-110,Final Visit,18
+2026-05,DUN Central,DUNE-110,Visit 3,21
+2026-06,ALB Centro,ATLAS-301,AE Follow-up,26
+2026-06,ALB Centro,ATLAS-301,Data Query Resolution,216
+2026-06,ALB Centro,ATLAS-301,Early Termination Visit,4
+2026-06,ALB Centro,ATLAS-301,Phone Call 1,47
+2026-06,ALB Centro,ATLAS-301,Screening,54
+2026-06,ALB Centro,ATLAS-301,Unscheduled Visit,31
+2026-06,ALB Centro,ATLAS-301,Visit 1,60
+2026-06,ALB Centro,ATLAS-301,Visit 2,47
+2026-06,ALB Centro,ATLAS-301,Visit 3,44
+2026-06,ALB Centro,ATLAS-301,Visit 4,42
+2026-06,ALB Centro,CORAL-205,Delivery Visit,13
+2026-06,ALB Centro,CORAL-205,Infant Visit 1 (Birth),16
+2026-06,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),19
+2026-06,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),15
+2026-06,ALB Centro,CORAL-205,Infant Visit 4 (Month 12),11
+2026-06,ALB Centro,CORAL-205,Maternal Screening,17
+2026-06,ALB Centro,CORAL-205,Maternal Visit 1,12
+2026-06,ALB Centro,CORAL-205,Maternal Visit 2,19
+2026-06,ALB Centro,HARBOR-330,Extension Day 1,10
+2026-06,ALB Centro,HARBOR-330,Extension End,7
+2026-06,ALB Centro,HARBOR-330,Extension Month 6,3
+2026-06,ALB Centro,HARBOR-330,Screening,5
+2026-06,ALB Centro,HARBOR-330,Visit 1,8
+2026-06,ALB Centro,HARBOR-330,Visit 2,6
+2026-06,ALB Centro,HARBOR-330,Visit 3,11
+2026-06,ALB Centro,LUMEN-118,Final Visit,1
+2026-06,ALB Centro,LUMEN-118,Screening,17
+2026-06,ALB Centro,LUMEN-118,Visit 1,18
+2026-06,ALB Centro,LUMEN-118,Visit 2,15
+2026-06,ALB Centro,LUMEN-118,Visit 3,12
+2026-06,ALB Norte,ATLAS-301,AE Follow-up,6
+2026-06,ALB Norte,ATLAS-301,Data Query Resolution,88
+2026-06,ALB Norte,ATLAS-301,Phone Call 1,29
+2026-06,ALB Norte,ATLAS-301,Screening,20
+2026-06,ALB Norte,ATLAS-301,Unscheduled Visit,6
+2026-06,ALB Norte,ATLAS-301,Visit 1,19
+2026-06,ALB Norte,ATLAS-301,Visit 2,16
+2026-06,ALB Norte,ATLAS-301,Visit 3,21
+2026-06,ALB Norte,ATLAS-301,Visit 4,12
+2026-06,ALB Norte,CORAL-205,Delivery Visit,8
+2026-06,ALB Norte,CORAL-205,Infant Visit 1 (Birth),9
+2026-06,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),6
+2026-06,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),9
+2026-06,ALB Norte,CORAL-205,Infant Visit 4 (Month 12),2
+2026-06,ALB Norte,CORAL-205,Maternal Screening,6
+2026-06,ALB Norte,CORAL-205,Maternal Visit 1,5
+2026-06,ALB Norte,CORAL-205,Maternal Visit 2,5
+2026-06,ALB Norte,HARBOR-330,Extension Day 1,8
+2026-06,ALB Norte,HARBOR-330,Extension End,4
+2026-06,ALB Norte,HARBOR-330,Extension Month 6,1
+2026-06,ALB Norte,HARBOR-330,Screening,4
+2026-06,ALB Norte,HARBOR-330,Visit 1,5
+2026-06,ALB Norte,HARBOR-330,Visit 2,7
+2026-06,ALB Norte,HARBOR-330,Visit 3,6
+2026-06,ALB Norte,LUMEN-118,Final Visit,1
+2026-06,ALB Norte,LUMEN-118,Screening,7
+2026-06,ALB Norte,LUMEN-118,Visit 1,11
+2026-06,ALB Norte,LUMEN-118,Visit 2,7
+2026-06,ALB Norte,LUMEN-118,Visit 3,2
+2026-06,BRS Principal,ATLAS-301,AE Follow-up,12
+2026-06,BRS Principal,ATLAS-301,Data Query Resolution,109
+2026-06,BRS Principal,ATLAS-301,Early Termination Visit,2
+2026-06,BRS Principal,ATLAS-301,Phone Call 1,37
+2026-06,BRS Principal,ATLAS-301,Screening,24
+2026-06,BRS Principal,ATLAS-301,Unscheduled Visit,13
+2026-06,BRS Principal,ATLAS-301,Visit 1,28
+2026-06,BRS Principal,ATLAS-301,Visit 2,29
+2026-06,BRS Principal,ATLAS-301,Visit 3,28
+2026-06,BRS Principal,ATLAS-301,Visit 4,17
+2026-06,BRS Principal,EMBER-404,Enrollment Visit,8
+2026-06,BRS Principal,EMBER-404,Final Visit,2
+2026-06,BRS Principal,EMBER-404,Illness Visit,5
+2026-06,BRS Principal,EMBER-404,Month 6 Visit,3
+2026-06,BRS Principal,EMBER-404,Weekly Remote Contact,243
+2026-06,BRS Principal,KESTREL-207,Final Visit,12
+2026-06,BRS Principal,KESTREL-207,Unscheduled Visit,2
+2026-06,BRS Principal,KESTREL-207,Visit 3,15
+2026-06,CMB Central,CORAL-205,Delivery Visit,5
+2026-06,CMB Central,CORAL-205,Infant Visit 1 (Birth),5
+2026-06,CMB Central,CORAL-205,Infant Visit 2 (Month 2),6
+2026-06,CMB Central,CORAL-205,Infant Visit 3 (Month 6),2
+2026-06,CMB Central,CORAL-205,Maternal Screening,5
+2026-06,CMB Central,CORAL-205,Maternal Visit 1,7
+2026-06,CMB Central,CORAL-205,Maternal Visit 2,4
+2026-06,CMB Central,EMBER-404,Enrollment Visit,4
+2026-06,CMB Central,EMBER-404,Final Visit,2
+2026-06,CMB Central,EMBER-404,Illness Visit,2
+2026-06,CMB Central,EMBER-404,Month 6 Visit,8
+2026-06,CMB Central,EMBER-404,Weekly Remote Contact,108
+2026-06,CMB Movil,CORAL-205,Delivery Visit,2
+2026-06,CMB Movil,CORAL-205,Infant Visit 1 (Birth),2
+2026-06,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),3
+2026-06,CMB Movil,CORAL-205,Maternal Screening,1
+2026-06,CMB Movil,CORAL-205,Maternal Visit 2,1
+2026-06,CMB Movil,EMBER-404,Weekly Remote Contact,33
+2026-06,CMB Temporal,EMBER-404,Weekly Remote Contact,25
+2026-06,DUN Central,DUNE-110,Final Visit,13
+2026-06,DUN Central,DUNE-110,Visit 3,28
+2026-07,ALB Centro,ATLAS-301,AE Follow-up,16
+2026-07,ALB Centro,ATLAS-301,Data Query Resolution,192
+2026-07,ALB Centro,ATLAS-301,Early Termination Visit,2
+2026-07,ALB Centro,ATLAS-301,Phone Call 1,61
+2026-07,ALB Centro,ATLAS-301,Screening,63
+2026-07,ALB Centro,ATLAS-301,Unscheduled Visit,40
+2026-07,ALB Centro,ATLAS-301,Visit 1,50
+2026-07,ALB Centro,ATLAS-301,Visit 2,57
+2026-07,ALB Centro,ATLAS-301,Visit 3,53
+2026-07,ALB Centro,ATLAS-301,Visit 4,42
+2026-07,ALB Centro,CORAL-205,Delivery Visit,16
+2026-07,ALB Centro,CORAL-205,Infant Visit 1 (Birth),10
+2026-07,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),15
+2026-07,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),16
+2026-07,ALB Centro,CORAL-205,Infant Visit 4 (Month 12),10
+2026-07,ALB Centro,CORAL-205,Maternal Screening,14
+2026-07,ALB Centro,CORAL-205,Maternal Visit 1,24
+2026-07,ALB Centro,CORAL-205,Maternal Visit 2,18
+2026-07,ALB Centro,HARBOR-330,Extension Day 1,8
+2026-07,ALB Centro,HARBOR-330,Extension End,7
+2026-07,ALB Centro,HARBOR-330,Extension Month 6,10
+2026-07,ALB Centro,HARBOR-330,Screening,22
+2026-07,ALB Centro,HARBOR-330,Visit 1,13
+2026-07,ALB Centro,HARBOR-330,Visit 2,11
+2026-07,ALB Centro,HARBOR-330,Visit 3,12
+2026-07,ALB Centro,LUMEN-118,Final Visit,20
+2026-07,ALB Centro,LUMEN-118,Screening,22
+2026-07,ALB Centro,LUMEN-118,Visit 1,17
+2026-07,ALB Centro,LUMEN-118,Visit 2,15
+2026-07,ALB Centro,LUMEN-118,Visit 3,13
+2026-07,ALB Norte,ATLAS-301,AE Follow-up,11
+2026-07,ALB Norte,ATLAS-301,Data Query Resolution,91
+2026-07,ALB Norte,ATLAS-301,Early Termination Visit,1
+2026-07,ALB Norte,ATLAS-301,Phone Call 1,26
+2026-07,ALB Norte,ATLAS-301,Screening,26
+2026-07,ALB Norte,ATLAS-301,Unscheduled Visit,12
+2026-07,ALB Norte,ATLAS-301,Visit 1,26
+2026-07,ALB Norte,ATLAS-301,Visit 2,29
+2026-07,ALB Norte,ATLAS-301,Visit 3,11
+2026-07,ALB Norte,ATLAS-301,Visit 4,9
+2026-07,ALB Norte,CORAL-205,Delivery Visit,4
+2026-07,ALB Norte,CORAL-205,Infant Visit 1 (Birth),4
+2026-07,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),5
+2026-07,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),9
+2026-07,ALB Norte,CORAL-205,Infant Visit 4 (Month 12),6
+2026-07,ALB Norte,CORAL-205,Maternal Screening,6
+2026-07,ALB Norte,CORAL-205,Maternal Visit 1,11
+2026-07,ALB Norte,CORAL-205,Maternal Visit 2,7
+2026-07,ALB Norte,HARBOR-330,Extension Day 1,4
+2026-07,ALB Norte,HARBOR-330,Extension End,3
+2026-07,ALB Norte,HARBOR-330,Extension Month 6,4
+2026-07,ALB Norte,HARBOR-330,Screening,10
+2026-07,ALB Norte,HARBOR-330,Visit 1,8
+2026-07,ALB Norte,HARBOR-330,Visit 2,6
+2026-07,ALB Norte,HARBOR-330,Visit 3,8
+2026-07,ALB Norte,LUMEN-118,Final Visit,6
+2026-07,ALB Norte,LUMEN-118,Screening,14
+2026-07,ALB Norte,LUMEN-118,Visit 1,10
+2026-07,ALB Norte,LUMEN-118,Visit 2,11
+2026-07,ALB Norte,LUMEN-118,Visit 3,3
+2026-07,BRS Principal,ATLAS-301,AE Follow-up,17
+2026-07,BRS Principal,ATLAS-301,Data Query Resolution,112
+2026-07,BRS Principal,ATLAS-301,Early Termination Visit,1
+2026-07,BRS Principal,ATLAS-301,Phone Call 1,22
+2026-07,BRS Principal,ATLAS-301,Screening,36
+2026-07,BRS Principal,ATLAS-301,Unscheduled Visit,14
+2026-07,BRS Principal,ATLAS-301,Visit 1,40
+2026-07,BRS Principal,ATLAS-301,Visit 2,20
+2026-07,BRS Principal,ATLAS-301,Visit 3,31
+2026-07,BRS Principal,ATLAS-301,Visit 4,26
+2026-07,BRS Principal,EMBER-404,Enrollment Visit,2
+2026-07,BRS Principal,EMBER-404,Final Visit,14
+2026-07,BRS Principal,EMBER-404,Illness Visit,5
+2026-07,BRS Principal,EMBER-404,Month 6 Visit,5
+2026-07,BRS Principal,EMBER-404,Weekly Remote Contact,243
+2026-07,BRS Principal,KESTREL-207,Final Visit,14
+2026-07,BRS Principal,KESTREL-207,Unscheduled Visit,2
+2026-07,CMB Central,CORAL-205,Delivery Visit,3
+2026-07,CMB Central,CORAL-205,Infant Visit 1 (Birth),7
+2026-07,CMB Central,CORAL-205,Infant Visit 2 (Month 2),15
+2026-07,CMB Central,CORAL-205,Infant Visit 3 (Month 6),8
+2026-07,CMB Central,CORAL-205,Infant Visit 4 (Month 12),1
+2026-07,CMB Central,CORAL-205,Maternal Screening,8
+2026-07,CMB Central,CORAL-205,Maternal Visit 1,6
+2026-07,CMB Central,CORAL-205,Maternal Visit 2,13
+2026-07,CMB Central,EMBER-404,Enrollment Visit,2
+2026-07,CMB Central,EMBER-404,Final Visit,2
+2026-07,CMB Central,EMBER-404,Illness Visit,1
+2026-07,CMB Central,EMBER-404,Month 6 Visit,3
+2026-07,CMB Central,EMBER-404,Weekly Remote Contact,123
+2026-07,CMB Movil,CORAL-205,Delivery Visit,7
+2026-07,CMB Movil,CORAL-205,Infant Visit 1 (Birth),1
+2026-07,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),4
+2026-07,CMB Movil,CORAL-205,Infant Visit 3 (Month 6),3
+2026-07,CMB Movil,CORAL-205,Maternal Screening,2
+2026-07,CMB Movil,CORAL-205,Maternal Visit 1,3
+2026-07,CMB Movil,CORAL-205,Maternal Visit 2,4
+2026-07,CMB Movil,EMBER-404,Enrollment Visit,2
+2026-07,CMB Movil,EMBER-404,Illness Visit,2
+2026-07,CMB Movil,EMBER-404,Weekly Remote Contact,36
+2026-07,CMB Temporal,EMBER-404,Weekly Remote Contact,28
+2026-07,DUN Central,DUNE-110,Final Visit,18
+2026-08,ALB Centro,ATLAS-301,AE Follow-up,20
+2026-08,ALB Centro,ATLAS-301,Data Query Resolution,210
+2026-08,ALB Centro,ATLAS-301,Early Termination Visit,9
+2026-08,ALB Centro,ATLAS-301,Phone Call 1,36
+2026-08,ALB Centro,ATLAS-301,Screening,66
+2026-08,ALB Centro,ATLAS-301,Unscheduled Visit,38
+2026-08,ALB Centro,ATLAS-301,Visit 1,58
+2026-08,ALB Centro,ATLAS-301,Visit 2,50
+2026-08,ALB Centro,ATLAS-301,Visit 3,59
+2026-08,ALB Centro,ATLAS-301,Visit 4,46
+2026-08,ALB Centro,CORAL-205,Delivery Visit,27
+2026-08,ALB Centro,CORAL-205,Infant Visit 1 (Birth),15
+2026-08,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),16
+2026-08,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),17
+2026-08,ALB Centro,CORAL-205,Infant Visit 4 (Month 12),23
+2026-08,ALB Centro,CORAL-205,Maternal Screening,12
+2026-08,ALB Centro,CORAL-205,Maternal Visit 1,25
+2026-08,ALB Centro,CORAL-205,Maternal Visit 2,21
+2026-08,ALB Centro,HARBOR-330,Extension Day 1,8
+2026-08,ALB Centro,HARBOR-330,Extension End,8
+2026-08,ALB Centro,HARBOR-330,Extension Month 6,6
+2026-08,ALB Centro,HARBOR-330,Screening,15
+2026-08,ALB Centro,HARBOR-330,Visit 1,17
+2026-08,ALB Centro,HARBOR-330,Visit 2,12
+2026-08,ALB Centro,HARBOR-330,Visit 3,8
+2026-08,ALB Centro,LUMEN-118,Final Visit,16
+2026-08,ALB Centro,LUMEN-118,Screening,14
+2026-08,ALB Centro,LUMEN-118,Visit 1,12
+2026-08,ALB Centro,LUMEN-118,Visit 2,21
+2026-08,ALB Centro,LUMEN-118,Visit 3,9
+2026-08,ALB Norte,ATLAS-301,AE Follow-up,6
+2026-08,ALB Norte,ATLAS-301,Data Query Resolution,109
+2026-08,ALB Norte,ATLAS-301,Early Termination Visit,1
+2026-08,ALB Norte,ATLAS-301,Phone Call 1,10
+2026-08,ALB Norte,ATLAS-301,Screening,15
+2026-08,ALB Norte,ATLAS-301,Unscheduled Visit,17
+2026-08,ALB Norte,ATLAS-301,Visit 1,15
+2026-08,ALB Norte,ATLAS-301,Visit 2,19
+2026-08,ALB Norte,ATLAS-301,Visit 3,27
+2026-08,ALB Norte,ATLAS-301,Visit 4,35
+2026-08,ALB Norte,CORAL-205,Delivery Visit,6
+2026-08,ALB Norte,CORAL-205,Infant Visit 1 (Birth),10
+2026-08,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),3
+2026-08,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),8
+2026-08,ALB Norte,CORAL-205,Infant Visit 4 (Month 12),5
+2026-08,ALB Norte,CORAL-205,Maternal Screening,1
+2026-08,ALB Norte,CORAL-205,Maternal Visit 1,8
+2026-08,ALB Norte,CORAL-205,Maternal Visit 2,5
+2026-08,ALB Norte,HARBOR-330,Extension Day 1,3
+2026-08,ALB Norte,HARBOR-330,Extension End,5
+2026-08,ALB Norte,HARBOR-330,Extension Month 6,2
+2026-08,ALB Norte,HARBOR-330,Screening,5
+2026-08,ALB Norte,HARBOR-330,Visit 1,12
+2026-08,ALB Norte,HARBOR-330,Visit 2,4
+2026-08,ALB Norte,HARBOR-330,Visit 3,1
+2026-08,ALB Norte,LUMEN-118,Final Visit,5
+2026-08,ALB Norte,LUMEN-118,Screening,4
+2026-08,ALB Norte,LUMEN-118,Visit 1,11
+2026-08,ALB Norte,LUMEN-118,Visit 2,8
+2026-08,ALB Norte,LUMEN-118,Visit 3,6
+2026-08,BRS Principal,ATLAS-301,AE Follow-up,14
+2026-08,BRS Principal,ATLAS-301,Data Query Resolution,130
+2026-08,BRS Principal,ATLAS-301,Early Termination Visit,1
+2026-08,BRS Principal,ATLAS-301,Phone Call 1,32
+2026-08,BRS Principal,ATLAS-301,Screening,28
+2026-08,BRS Principal,ATLAS-301,Unscheduled Visit,18
+2026-08,BRS Principal,ATLAS-301,Visit 1,19
+2026-08,BRS Principal,ATLAS-301,Visit 2,24
+2026-08,BRS Principal,ATLAS-301,Visit 3,16
+2026-08,BRS Principal,ATLAS-301,Visit 4,29
+2026-08,BRS Principal,EMBER-404,Enrollment Visit,7
+2026-08,BRS Principal,EMBER-404,Final Visit,4
+2026-08,BRS Principal,EMBER-404,Illness Visit,4
+2026-08,BRS Principal,EMBER-404,Month 6 Visit,6
+2026-08,BRS Principal,EMBER-404,Weekly Remote Contact,247
+2026-08,BRS Principal,KESTREL-207,Final Visit,12
+2026-08,BRS Principal,KESTREL-207,Unscheduled Visit,2
+2026-08,CMB Central,CORAL-205,Delivery Visit,2
+2026-08,CMB Central,CORAL-205,Infant Visit 1 (Birth),6
+2026-08,CMB Central,CORAL-205,Infant Visit 2 (Month 2),5
+2026-08,CMB Central,CORAL-205,Infant Visit 3 (Month 6),6
+2026-08,CMB Central,CORAL-205,Infant Visit 4 (Month 12),4
+2026-08,CMB Central,CORAL-205,Maternal Screening,18
+2026-08,CMB Central,CORAL-205,Maternal Visit 1,17
+2026-08,CMB Central,CORAL-205,Maternal Visit 2,12
+2026-08,CMB Central,EMBER-404,Enrollment Visit,7
+2026-08,CMB Central,EMBER-404,Final Visit,2
+2026-08,CMB Central,EMBER-404,Illness Visit,4
+2026-08,CMB Central,EMBER-404,Month 6 Visit,2
+2026-08,CMB Central,EMBER-404,Weekly Remote Contact,170
+2026-08,CMB Movil,CORAL-205,Infant Visit 1 (Birth),1
+2026-08,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),1
+2026-08,CMB Movil,CORAL-205,Infant Visit 3 (Month 6),3
+2026-08,CMB Movil,CORAL-205,Infant Visit 4 (Month 12),1
+2026-08,CMB Movil,CORAL-205,Maternal Screening,6
+2026-08,CMB Movil,CORAL-205,Maternal Visit 1,3
+2026-08,CMB Movil,CORAL-205,Maternal Visit 2,8
+2026-08,CMB Movil,EMBER-404,Final Visit,1
+2026-08,CMB Movil,EMBER-404,Month 6 Visit,1
+2026-08,CMB Movil,EMBER-404,Weekly Remote Contact,37
+2026-08,DUN Central,DUNE-110,Final Visit,20
+2026-09,ALB Centro,ATLAS-301,AE Follow-up,32
+2026-09,ALB Centro,ATLAS-301,Data Query Resolution,237
+2026-09,ALB Centro,ATLAS-301,Early Termination Visit,6
+2026-09,ALB Centro,ATLAS-301,Phone Call 1,49
+2026-09,ALB Centro,ATLAS-301,Screening,55
+2026-09,ALB Centro,ATLAS-301,Unscheduled Visit,34
+2026-09,ALB Centro,ATLAS-301,Visit 1,69
+2026-09,ALB Centro,ATLAS-301,Visit 2,68
+2026-09,ALB Centro,ATLAS-301,Visit 3,51
+2026-09,ALB Centro,ATLAS-301,Visit 4,43
+2026-09,ALB Centro,CORAL-205,Delivery Visit,11
+2026-09,ALB Centro,CORAL-205,Infant Visit 1 (Birth),17
+2026-09,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),9
+2026-09,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),15
+2026-09,ALB Centro,CORAL-205,Infant Visit 4 (Month 12),15
+2026-09,ALB Centro,CORAL-205,Maternal Screening,11
+2026-09,ALB Centro,CORAL-205,Maternal Visit 1,16
+2026-09,ALB Centro,CORAL-205,Maternal Visit 2,23
+2026-09,ALB Centro,HARBOR-330,Extension Day 1,6
+2026-09,ALB Centro,HARBOR-330,Extension End,8
+2026-09,ALB Centro,HARBOR-330,Extension Month 6,9
+2026-09,ALB Centro,HARBOR-330,Screening,15
+2026-09,ALB Centro,HARBOR-330,Visit 1,15
+2026-09,ALB Centro,HARBOR-330,Visit 2,25
+2026-09,ALB Centro,HARBOR-330,Visit 3,11
+2026-09,ALB Centro,LUMEN-118,Final Visit,12
+2026-09,ALB Centro,LUMEN-118,Screening,14
+2026-09,ALB Centro,LUMEN-118,Visit 1,14
+2026-09,ALB Centro,LUMEN-118,Visit 2,18
+2026-09,ALB Centro,LUMEN-118,Visit 3,12
+2026-09,ALB Norte,ATLAS-301,AE Follow-up,6
+2026-09,ALB Norte,ATLAS-301,Data Query Resolution,99
+2026-09,ALB Norte,ATLAS-301,Phone Call 1,24
+2026-09,ALB Norte,ATLAS-301,Screening,28
+2026-09,ALB Norte,ATLAS-301,Unscheduled Visit,18
+2026-09,ALB Norte,ATLAS-301,Visit 1,25
+2026-09,ALB Norte,ATLAS-301,Visit 2,31
+2026-09,ALB Norte,ATLAS-301,Visit 3,15
+2026-09,ALB Norte,ATLAS-301,Visit 4,25
+2026-09,ALB Norte,CORAL-205,Delivery Visit,10
+2026-09,ALB Norte,CORAL-205,Infant Visit 1 (Birth),3
+2026-09,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),6
+2026-09,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),5
+2026-09,ALB Norte,CORAL-205,Infant Visit 4 (Month 12),8
+2026-09,ALB Norte,CORAL-205,Maternal Screening,5
+2026-09,ALB Norte,CORAL-205,Maternal Visit 1,4
+2026-09,ALB Norte,CORAL-205,Maternal Visit 2,9
+2026-09,ALB Norte,HARBOR-330,Extension Day 1,3
+2026-09,ALB Norte,HARBOR-330,Extension End,5
+2026-09,ALB Norte,HARBOR-330,Extension Month 6,6
+2026-09,ALB Norte,HARBOR-330,Screening,5
+2026-09,ALB Norte,HARBOR-330,Visit 1,8
+2026-09,ALB Norte,HARBOR-330,Visit 2,8
+2026-09,ALB Norte,HARBOR-330,Visit 3,5
+2026-09,ALB Norte,LUMEN-118,Final Visit,11
+2026-09,ALB Norte,LUMEN-118,Screening,8
+2026-09,ALB Norte,LUMEN-118,Visit 1,10
+2026-09,ALB Norte,LUMEN-118,Visit 2,8
+2026-09,ALB Norte,LUMEN-118,Visit 3,3
+2026-09,BRS Principal,ATLAS-301,AE Follow-up,14
+2026-09,BRS Principal,ATLAS-301,Data Query Resolution,115
+2026-09,BRS Principal,ATLAS-301,Early Termination Visit,2
+2026-09,BRS Principal,ATLAS-301,Phone Call 1,24
+2026-09,BRS Principal,ATLAS-301,Screening,20
+2026-09,BRS Principal,ATLAS-301,Unscheduled Visit,18
+2026-09,BRS Principal,ATLAS-301,Visit 1,20
+2026-09,BRS Principal,ATLAS-301,Visit 2,30
+2026-09,BRS Principal,ATLAS-301,Visit 3,33
+2026-09,BRS Principal,ATLAS-301,Visit 4,16
+2026-09,BRS Principal,EMBER-404,Enrollment Visit,6
+2026-09,BRS Principal,EMBER-404,Final Visit,2
+2026-09,BRS Principal,EMBER-404,Illness Visit,3
+2026-09,BRS Principal,EMBER-404,Month 6 Visit,15
+2026-09,BRS Principal,EMBER-404,Weekly Remote Contact,243
+2026-09,BRS Principal,KESTREL-207,Final Visit,8
+2026-09,BRS Principal,KESTREL-207,Unscheduled Visit,3
+2026-09,CMB Central,CORAL-205,Delivery Visit,11
+2026-09,CMB Central,CORAL-205,Infant Visit 1 (Birth),7
+2026-09,CMB Central,CORAL-205,Infant Visit 2 (Month 2),11
+2026-09,CMB Central,CORAL-205,Infant Visit 3 (Month 6),7
+2026-09,CMB Central,CORAL-205,Infant Visit 4 (Month 12),12
+2026-09,CMB Central,CORAL-205,Maternal Screening,7
+2026-09,CMB Central,CORAL-205,Maternal Visit 1,9
+2026-09,CMB Central,CORAL-205,Maternal Visit 2,12
+2026-09,CMB Central,EMBER-404,Enrollment Visit,5
+2026-09,CMB Central,EMBER-404,Final Visit,1
+2026-09,CMB Central,EMBER-404,Illness Visit,2
+2026-09,CMB Central,EMBER-404,Month 6 Visit,1
+2026-09,CMB Central,EMBER-404,Weekly Remote Contact,138
+2026-09,CMB Movil,CORAL-205,Delivery Visit,1
+2026-09,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),1
+2026-09,CMB Movil,CORAL-205,Infant Visit 3 (Month 6),1
+2026-09,CMB Movil,CORAL-205,Infant Visit 4 (Month 12),3
+2026-09,CMB Movil,CORAL-205,Maternal Screening,4
+2026-09,CMB Movil,CORAL-205,Maternal Visit 1,2
+2026-09,CMB Movil,CORAL-205,Maternal Visit 2,7
+2026-09,CMB Movil,EMBER-404,Enrollment Visit,3
+2026-09,CMB Movil,EMBER-404,Final Visit,2
+2026-09,CMB Movil,EMBER-404,Illness Visit,1
+2026-09,CMB Movil,EMBER-404,Month 6 Visit,1
+2026-09,CMB Movil,EMBER-404,Weekly Remote Contact,36
+2026-09,DUN Central,DUNE-110,Final Visit,16
+2026-10,ALB Centro,ATLAS-301,AE Follow-up,19
+2026-10,ALB Centro,ATLAS-301,Data Query Resolution,203
+2026-10,ALB Centro,ATLAS-301,Early Termination Visit,1
+2026-10,ALB Centro,ATLAS-301,Phone Call 1,49
+2026-10,ALB Centro,ATLAS-301,Screening,42
+2026-10,ALB Centro,ATLAS-301,Unscheduled Visit,26
+2026-10,ALB Centro,ATLAS-301,Visit 1,65
+2026-10,ALB Centro,ATLAS-301,Visit 2,52
+2026-10,ALB Centro,ATLAS-301,Visit 3,47
+2026-10,ALB Centro,ATLAS-301,Visit 4,48
+2026-10,ALB Centro,CORAL-205,Delivery Visit,16
+2026-10,ALB Centro,CORAL-205,Infant Visit 1 (Birth),14
+2026-10,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),17
+2026-10,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),16
+2026-10,ALB Centro,CORAL-205,Infant Visit 4 (Month 12),7
+2026-10,ALB Centro,CORAL-205,Maternal Screening,12
+2026-10,ALB Centro,CORAL-205,Maternal Visit 1,10
+2026-10,ALB Centro,CORAL-205,Maternal Visit 2,17
+2026-10,ALB Centro,HARBOR-330,Extension Day 1,6
+2026-10,ALB Centro,HARBOR-330,Extension End,7
+2026-10,ALB Centro,HARBOR-330,Extension Month 6,8
+2026-10,ALB Centro,HARBOR-330,Screening,13
+2026-10,ALB Centro,HARBOR-330,Visit 1,10
+2026-10,ALB Centro,HARBOR-330,Visit 2,11
+2026-10,ALB Centro,HARBOR-330,Visit 3,8
+2026-10,ALB Centro,LUMEN-118,Final Visit,19
+2026-10,ALB Centro,LUMEN-118,Screening,6
+2026-10,ALB Centro,LUMEN-118,Visit 1,18
+2026-10,ALB Centro,LUMEN-118,Visit 2,10
+2026-10,ALB Centro,LUMEN-118,Visit 3,12
+2026-10,ALB Norte,ATLAS-301,AE Follow-up,9
+2026-10,ALB Norte,ATLAS-301,Data Query Resolution,94
+2026-10,ALB Norte,ATLAS-301,Early Termination Visit,3
+2026-10,ALB Norte,ATLAS-301,Phone Call 1,31
+2026-10,ALB Norte,ATLAS-301,Screening,16
+2026-10,ALB Norte,ATLAS-301,Unscheduled Visit,16
+2026-10,ALB Norte,ATLAS-301,Visit 1,19
+2026-10,ALB Norte,ATLAS-301,Visit 2,27
+2026-10,ALB Norte,ATLAS-301,Visit 3,12
+2026-10,ALB Norte,ATLAS-301,Visit 4,28
+2026-10,ALB Norte,CORAL-205,Delivery Visit,13
+2026-10,ALB Norte,CORAL-205,Infant Visit 1 (Birth),8
+2026-10,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),7
+2026-10,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),13
+2026-10,ALB Norte,CORAL-205,Infant Visit 4 (Month 12),5
+2026-10,ALB Norte,CORAL-205,Maternal Screening,8
+2026-10,ALB Norte,CORAL-205,Maternal Visit 1,6
+2026-10,ALB Norte,CORAL-205,Maternal Visit 2,5
+2026-10,ALB Norte,HARBOR-330,Extension Day 1,4
+2026-10,ALB Norte,HARBOR-330,Extension End,2
+2026-10,ALB Norte,HARBOR-330,Extension Month 6,4
+2026-10,ALB Norte,HARBOR-330,Screening,5
+2026-10,ALB Norte,HARBOR-330,Visit 1,4
+2026-10,ALB Norte,HARBOR-330,Visit 2,3
+2026-10,ALB Norte,HARBOR-330,Visit 3,6
+2026-10,ALB Norte,LUMEN-118,Final Visit,7
+2026-10,ALB Norte,LUMEN-118,Screening,6
+2026-10,ALB Norte,LUMEN-118,Visit 1,6
+2026-10,ALB Norte,LUMEN-118,Visit 2,8
+2026-10,ALB Norte,LUMEN-118,Visit 3,5
+2026-10,BRS Principal,ATLAS-301,AE Follow-up,12
+2026-10,BRS Principal,ATLAS-301,Data Query Resolution,132
+2026-10,BRS Principal,ATLAS-301,Early Termination Visit,6
+2026-10,BRS Principal,ATLAS-301,Phone Call 1,28
+2026-10,BRS Principal,ATLAS-301,Screening,23
+2026-10,BRS Principal,ATLAS-301,Unscheduled Visit,14
+2026-10,BRS Principal,ATLAS-301,Visit 1,25
+2026-10,BRS Principal,ATLAS-301,Visit 2,24
+2026-10,BRS Principal,ATLAS-301,Visit 3,27
+2026-10,BRS Principal,ATLAS-301,Visit 4,15
+2026-10,BRS Principal,EMBER-404,Enrollment Visit,8
+2026-10,BRS Principal,EMBER-404,Final Visit,10
+2026-10,BRS Principal,EMBER-404,Illness Visit,2
+2026-10,BRS Principal,EMBER-404,Month 6 Visit,8
+2026-10,BRS Principal,EMBER-404,Weekly Remote Contact,244
+2026-10,CMB Central,CORAL-205,Delivery Visit,9
+2026-10,CMB Central,CORAL-205,Infant Visit 1 (Birth),11
+2026-10,CMB Central,CORAL-205,Infant Visit 2 (Month 2),8
+2026-10,CMB Central,CORAL-205,Infant Visit 3 (Month 6),10
+2026-10,CMB Central,CORAL-205,Infant Visit 4 (Month 12),14
+2026-10,CMB Central,CORAL-205,Maternal Screening,13
+2026-10,CMB Central,CORAL-205,Maternal Visit 1,8
+2026-10,CMB Central,CORAL-205,Maternal Visit 2,9
+2026-10,CMB Central,EMBER-404,Enrollment Visit,2
+2026-10,CMB Central,EMBER-404,Final Visit,1
+2026-10,CMB Central,EMBER-404,Illness Visit,2
+2026-10,CMB Central,EMBER-404,Month 6 Visit,1
+2026-10,CMB Central,EMBER-404,Weekly Remote Contact,148
+2026-10,CMB Movil,CORAL-205,Delivery Visit,1
+2026-10,CMB Movil,CORAL-205,Infant Visit 1 (Birth),8
+2026-10,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),3
+2026-10,CMB Movil,CORAL-205,Infant Visit 4 (Month 12),1
+2026-10,CMB Movil,CORAL-205,Maternal Screening,2
+2026-10,CMB Movil,CORAL-205,Maternal Visit 1,1
+2026-10,CMB Movil,CORAL-205,Maternal Visit 2,4
+2026-10,CMB Movil,EMBER-404,Final Visit,1
+2026-10,CMB Movil,EMBER-404,Illness Visit,1
+2026-10,CMB Movil,EMBER-404,Weekly Remote Contact,28
+2026-11,ALB Centro,ATLAS-301,AE Follow-up,21
+2026-11,ALB Centro,ATLAS-301,Data Query Resolution,220
+2026-11,ALB Centro,ATLAS-301,Early Termination Visit,4
+2026-11,ALB Centro,ATLAS-301,Phone Call 1,37
+2026-11,ALB Centro,ATLAS-301,Screening,60
+2026-11,ALB Centro,ATLAS-301,Unscheduled Visit,35
+2026-11,ALB Centro,ATLAS-301,Visit 1,62
+2026-11,ALB Centro,ATLAS-301,Visit 2,57
+2026-11,ALB Centro,ATLAS-301,Visit 3,38
+2026-11,ALB Centro,ATLAS-301,Visit 4,52
+2026-11,ALB Centro,CORAL-205,Delivery Visit,15
+2026-11,ALB Centro,CORAL-205,Infant Visit 1 (Birth),18
+2026-11,ALB Centro,CORAL-205,Infant Visit 2 (Month 2),19
+2026-11,ALB Centro,CORAL-205,Infant Visit 3 (Month 6),17
+2026-11,ALB Centro,CORAL-205,Infant Visit 4 (Month 12),17
+2026-11,ALB Centro,CORAL-205,Maternal Screening,11
+2026-11,ALB Centro,CORAL-205,Maternal Visit 1,14
+2026-11,ALB Centro,CORAL-205,Maternal Visit 2,14
+2026-11,ALB Centro,HARBOR-330,Extension Day 1,7
+2026-11,ALB Centro,HARBOR-330,Extension End,5
+2026-11,ALB Centro,HARBOR-330,Extension Month 6,4
+2026-11,ALB Centro,HARBOR-330,Screening,16
+2026-11,ALB Centro,HARBOR-330,Visit 1,15
+2026-11,ALB Centro,HARBOR-330,Visit 2,9
+2026-11,ALB Centro,HARBOR-330,Visit 3,18
+2026-11,ALB Centro,LUMEN-118,Final Visit,17
+2026-11,ALB Centro,LUMEN-118,Screening,16
+2026-11,ALB Centro,LUMEN-118,Visit 1,16
+2026-11,ALB Centro,LUMEN-118,Visit 2,14
+2026-11,ALB Centro,LUMEN-118,Visit 3,14
+2026-11,ALB Norte,ATLAS-301,AE Follow-up,4
+2026-11,ALB Norte,ATLAS-301,Data Query Resolution,129
+2026-11,ALB Norte,ATLAS-301,Early Termination Visit,2
+2026-11,ALB Norte,ATLAS-301,Phone Call 1,22
+2026-11,ALB Norte,ATLAS-301,Screening,26
+2026-11,ALB Norte,ATLAS-301,Unscheduled Visit,16
+2026-11,ALB Norte,ATLAS-301,Visit 1,29
+2026-11,ALB Norte,ATLAS-301,Visit 2,23
+2026-11,ALB Norte,ATLAS-301,Visit 3,12
+2026-11,ALB Norte,ATLAS-301,Visit 4,19
+2026-11,ALB Norte,CORAL-205,Delivery Visit,7
+2026-11,ALB Norte,CORAL-205,Infant Visit 1 (Birth),3
+2026-11,ALB Norte,CORAL-205,Infant Visit 2 (Month 2),8
+2026-11,ALB Norte,CORAL-205,Infant Visit 3 (Month 6),5
+2026-11,ALB Norte,CORAL-205,Infant Visit 4 (Month 12),6
+2026-11,ALB Norte,CORAL-205,Maternal Screening,6
+2026-11,ALB Norte,CORAL-205,Maternal Visit 1,5
+2026-11,ALB Norte,CORAL-205,Maternal Visit 2,5
+2026-11,ALB Norte,HARBOR-330,Extension Day 1,4
+2026-11,ALB Norte,HARBOR-330,Extension End,1
+2026-11,ALB Norte,HARBOR-330,Extension Month 6,2
+2026-11,ALB Norte,HARBOR-330,Screening,13
+2026-11,ALB Norte,HARBOR-330,Visit 1,4
+2026-11,ALB Norte,HARBOR-330,Visit 2,7
+2026-11,ALB Norte,HARBOR-330,Visit 3,5
+2026-11,ALB Norte,LUMEN-118,Final Visit,2
+2026-11,ALB Norte,LUMEN-118,Screening,11
+2026-11,ALB Norte,LUMEN-118,Visit 1,8
+2026-11,ALB Norte,LUMEN-118,Visit 2,9
+2026-11,ALB Norte,LUMEN-118,Visit 3,8
+2026-11,BRS Principal,ATLAS-301,AE Follow-up,12
+2026-11,BRS Principal,ATLAS-301,Data Query Resolution,125
+2026-11,BRS Principal,ATLAS-301,Early Termination Visit,5
+2026-11,BRS Principal,ATLAS-301,Phone Call 1,29
+2026-11,BRS Principal,ATLAS-301,Screening,21
+2026-11,BRS Principal,ATLAS-301,Unscheduled Visit,10
+2026-11,BRS Principal,ATLAS-301,Visit 1,21
+2026-11,BRS Principal,ATLAS-301,Visit 2,20
+2026-11,BRS Principal,ATLAS-301,Visit 3,36
+2026-11,BRS Principal,ATLAS-301,Visit 4,23
+2026-11,BRS Principal,EMBER-404,Enrollment Visit,1
+2026-11,BRS Principal,EMBER-404,Final Visit,4
+2026-11,BRS Principal,EMBER-404,Illness Visit,8
+2026-11,BRS Principal,EMBER-404,Month 6 Visit,1
+2026-11,BRS Principal,EMBER-404,Weekly Remote Contact,268
+2026-11,CMB Central,CORAL-205,Delivery Visit,17
+2026-11,CMB Central,CORAL-205,Infant Visit 1 (Birth),16
+2026-11,CMB Central,CORAL-205,Infant Visit 2 (Month 2),11
+2026-11,CMB Central,CORAL-205,Infant Visit 3 (Month 6),6
+2026-11,CMB Central,CORAL-205,Infant Visit 4 (Month 12),5
+2026-11,CMB Central,CORAL-205,Maternal Screening,5
+2026-11,CMB Central,CORAL-205,Maternal Visit 1,6
+2026-11,CMB Central,CORAL-205,Maternal Visit 2,15
+2026-11,CMB Central,EMBER-404,Enrollment Visit,1
+2026-11,CMB Central,EMBER-404,Final Visit,3
+2026-11,CMB Central,EMBER-404,Illness Visit,4
+2026-11,CMB Central,EMBER-404,Month 6 Visit,1
+2026-11,CMB Central,EMBER-404,Weekly Remote Contact,137
+2026-11,CMB Movil,CORAL-205,Delivery Visit,2
+2026-11,CMB Movil,CORAL-205,Infant Visit 1 (Birth),2
+2026-11,CMB Movil,CORAL-205,Infant Visit 2 (Month 2),3
+2026-11,CMB Movil,CORAL-205,Infant Visit 3 (Month 6),3
+2026-11,CMB Movil,CORAL-205,Maternal Screening,3
+2026-11,CMB Movil,CORAL-205,Maternal Visit 2,4
+2026-11,CMB Movil,EMBER-404,Weekly Remote Contact,27

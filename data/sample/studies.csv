@@ -1,0 +1,13 @@
+study,design,status,sites
+ATLAS-301,"Adult vaccine, Phase 3",Backlog,ALB; BRS
+BOREAL-102,"Vaccine, Phase 1",Finished,ALB
+CORAL-205,"Maternal immunization, Phase 3",Backlog,ALB; CMB
+DUNE-110,Phase 2,Finished,DUN
+EMBER-404,Observational surveillance (weekly remote contacts),Backlog,BRS; CMB
+FJORD-220,Phase 3,Pipeline,ALB; BRS; EVA
+GLACIER-150,Phase 2,Cancelled,ALB
+HARBOR-330,Phase 3 + open-label extension,Backlog,ALB
+IRIS-012,Single-visit epidemiology study,Finished,CMB
+JUNIPER-500,Phase 3,Pipeline,CMB; DUN; EVA
+KESTREL-207,Phase 2,Paused,BRS
+LUMEN-118,Phase 3,Backlog,ALB

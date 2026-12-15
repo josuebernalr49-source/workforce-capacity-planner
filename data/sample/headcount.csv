@@ -1,0 +1,37 @@
+site,role,headcount_fte
+ALB,Principal Investigator,1.0
+ALB,Sub-Investigator,2.5
+ALB,Study Nurse,3.0
+ALB,Study Coordinator,3.0
+ALB,Pharmacist,0.5
+ALB,Lab Technician,1.5
+ALB,Data Entry Specialist,3.5
+ALB,Call Center Agent,0.5
+BRS,Principal Investigator,0.5
+BRS,Sub-Investigator,0.5
+BRS,Study Nurse,0.5
+BRS,Study Coordinator,1.0
+BRS,Pharmacist,0.5
+BRS,Lab Technician,0.5
+BRS,Data Entry Specialist,1.0
+BRS,Call Center Agent,0.5
+CMB,Principal Investigator,0.5
+CMB,Sub-Investigator,0.5
+CMB,Study Nurse,0.5
+CMB,Study Coordinator,0.5
+CMB,Pharmacist,0.5
+CMB,Lab Technician,0.5
+CMB,Data Entry Specialist,0.5
+CMB,Call Center Agent,0.5
+DUN,Principal Investigator,1.0
+DUN,Sub-Investigator,0.5
+DUN,Study Nurse,1.0
+DUN,Study Coordinator,1.0
+DUN,Lab Technician,0.5
+DUN,Data Entry Specialist,0.5
+EVA,Principal Investigator,0.5
+EVA,Sub-Investigator,0.5
+EVA,Study Nurse,1.0
+EVA,Study Coordinator,1.0
+EVA,Data Entry Specialist,0.5
+ALB,Research Assistant,2.0

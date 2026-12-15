@@ -1,0 +1,544 @@
+site,study,activity,role,minutes
+ALB,ATLAS-301,Screening,Principal Investigator,15
+ALB,ATLAS-301,Screening,Sub-Investigator,35
+ALB,ATLAS-301,Screening,Study Nurse,40
+ALB,ATLAS-301,Screening,Study Coordinator,55
+ALB,ATLAS-301,Screening,Lab Technician,20
+ALB,ATLAS-301,Screening,Data Entry Specialist,45
+ALB,ATLAS-301,Visit 1,Principal Investigator,10
+ALB,ATLAS-301,Visit 1,Sub-Investigator,25
+ALB,ATLAS-301,Visit 1,Study Nurse,45
+ALB,ATLAS-301,Visit 1,Study Coordinator,30
+ALB,ATLAS-301,Visit 1,Pharmacist,20
+ALB,ATLAS-301,Visit 1,Lab Technician,15
+ALB,ATLAS-301,Visit 1,Data Entry Specialist,35
+ALB,ATLAS-301,Visit 2,Principal Investigator,10
+ALB,ATLAS-301,Visit 2,Sub-Investigator,25
+ALB,ATLAS-301,Visit 2,Study Nurse,45
+ALB,ATLAS-301,Visit 2,Study Coordinator,30
+ALB,ATLAS-301,Visit 2,Pharmacist,20
+ALB,ATLAS-301,Visit 2,Lab Technician,15
+ALB,ATLAS-301,Visit 2,Data Entry Specialist,30
+ALB,ATLAS-301,Phone Call 1,Study Coordinator,5
+ALB,ATLAS-301,Phone Call 1,Data Entry Specialist,10
+ALB,ATLAS-301,Phone Call 1,Call Center Agent,15
+ALB,ATLAS-301,Visit  3 ,Sub-Investigator,20
+ALB,ATLAS-301,Visit  3 ,Study Nurse,30
+ALB,ATLAS-301,Visit  3 ,Study Coordinator,25
+ALB,ATLAS-301,Visit  3 ,Lab Technician,15
+ALB,ATLAS-301,Visit  3 ,Data Entry Specialist,30
+ALB,ATLAS-301,Visit 4,Sub-Investigator,20
+ALB,ATLAS-301,Visit 4,Study Nurse,30
+ALB,ATLAS-301,Visit 4,Study Coordinator,25
+ALB,ATLAS-301,Visit 4,Lab Technician,15
+ALB,ATLAS-301,Visit 4,Data Entry Specialist,30
+ALB,ATLAS-301,Unscheduled Visit,Sub-Investigator,25
+ALB,ATLAS-301,Unscheduled Visit,Study Nurse,30
+ALB,ATLAS-301,Unscheduled Visit,Study Coordinator,20
+ALB,ATLAS-301,Unscheduled Visit,Data Entry Specialist,25
+ALB,ATLAS-301,AE Follow-up,Principal Investigator,15
+ALB,ATLAS-301,AE Follow-up,Sub-Investigator,30
+ALB,ATLAS-301,AE Follow-up,Study Coordinator,20
+ALB,ATLAS-301,AE Follow-up,Data Entry Specialist,30
+ALB,ATLAS-301,Data Query Resolution,Study Coordinator,10
+ALB,ATLAS-301,Data Query Resolution,Data Entry Specialist,15
+ALB,ATLAS-301,Early Termination Visit,Sub-Investigator,20
+ALB,ATLAS-301,Early Termination Visit,Study Nurse,20
+ALB,ATLAS-301,Early Termination Visit,Study Coordinator,30
+ALB,ATLAS-301,Early Termination Visit,Data Entry Specialist,30
+ALB,CORAL-205,Maternal Screening,Principal Investigator,15
+ALB,CORAL-205,Maternal Screening,Sub-Investigator,35
+ALB,CORAL-205,Maternal Screening,Study Nurse,50
+ALB,CORAL-205,Maternal Screening,Study Coordinator,55
+ALB,CORAL-205,Maternal Screening,Lab Technician,20
+ALB,CORAL-205,Maternal Screening,Data Entry Specialist,40
+ALB,CORAL-205,Maternal Visit 1,Principal Investigator,10
+ALB,CORAL-205,Maternal Visit 1,Sub-Investigator,25
+ALB,CORAL-205,Maternal Visit 1,Study Nurse,45
+ALB,CORAL-205,Maternal Visit 1,Study Coordinator,30
+ALB,CORAL-205,Maternal Visit 1,Pharmacist,20
+ALB,CORAL-205,Maternal Visit 1,Lab Technician,15
+ALB,CORAL-205,Maternal Visit 1,Data Entry Specialist,35
+ALB,CORAL-205,Maternal Visit 2,Sub-Investigator,20
+ALB,CORAL-205,Maternal Visit 2,Study Nurse,30
+ALB,CORAL-205,Maternal Visit 2,Study Coordinator,25
+ALB,CORAL-205,Maternal Visit 2,Lab Technician,15
+ALB,CORAL-205,Maternal Visit 2,Data Entry Specialist,30
+ALB,CORAL-205,Delivery Visit,Principal Investigator,15
+ALB,CORAL-205,Delivery Visit,Sub-Investigator,30
+ALB,CORAL-205,Delivery Visit,Study Nurse,55
+ALB,CORAL-205,Delivery Visit,Study Coordinator,30
+ALB,CORAL-205,Delivery Visit,Lab Technician,20
+ALB,CORAL-205,Delivery Visit,Data Entry Specialist,40
+ALB,CORAL-205,Infant Visit 1 (Birth),Sub-Investigator,25
+ALB,CORAL-205,Infant Visit 1 (Birth),Study Nurse,40
+ALB,CORAL-205,Infant Visit 1 (Birth),Study Coordinator,25
+ALB,CORAL-205,Infant Visit 1 (Birth),Lab Technician,20
+ALB,CORAL-205,Infant Visit 1 (Birth),Data Entry Specialist,30
+ALB,CORAL-205,Infant Visit 2 (Month 2),Sub-Investigator,25
+ALB,CORAL-205,Infant Visit 2 (Month 2),Study Nurse,35
+ALB,CORAL-205,Infant Visit 2 (Month 2),Study Coordinator,25
+ALB,CORAL-205,Infant Visit 2 (Month 2),Lab Technician,20
+ALB,CORAL-205,Infant Visit 2 (Month 2),Data Entry Specialist,30
+ALB,CORAL-205,Infant Visit 3 (Month 6),Sub-Investigator,25
+ALB,CORAL-205,Infant Visit 3 (Month 6),Study Nurse,40
+ALB,CORAL-205,Infant Visit 3 (Month 6),Study Coordinator,25
+ALB,CORAL-205,Infant Visit 3 (Month 6),Lab Technician,20
+ALB,CORAL-205,Infant Visit 3 (Month 6),Data Entry Specialist,30
+ALB,CORAL-205,Infant Visit 4 (Month 12),Sub-Investigator,25
+ALB,CORAL-205,Infant Visit 4 (Month 12),Study Nurse,45
+ALB,CORAL-205,Infant Visit 4 (Month 12),Study Coordinator,25
+ALB,CORAL-205,Infant Visit 4 (Month 12),Lab Technician,20
+ALB,CORAL-205,Infant Visit 4 (Month 12),Data Entry Specialist,30
+ALB,FJORD-220,Screening,Principal Investigator,15
+ALB,FJORD-220,Screening,Sub-Investigator,40
+ALB,FJORD-220,Screening,Study Nurse,45
+ALB,FJORD-220,Screening,Study Coordinator,55
+ALB,FJORD-220,Screening,Lab Technician,20
+ALB,FJORD-220,Screening,Data Entry Specialist,35
+ALB,FJORD-220,Visit 1,Principal Investigator,10
+ALB,FJORD-220,Visit 1,Sub-Investigator,25
+ALB,FJORD-220,Visit 1,Study Nurse,45
+ALB,FJORD-220,Visit 1,Study Coordinator,30
+ALB,FJORD-220,Visit 1,Pharmacist,20
+ALB,FJORD-220,Visit 1,Lab Technician,15
+ALB,FJORD-220,Visit 1,Data Entry Specialist,35
+ALB,FJORD-220,Visit 2,Principal Investigator,10
+ALB,FJORD-220,Visit 2,Sub-Investigator,25
+ALB,FJORD-220,Visit 2,Study Nurse,50
+ALB,FJORD-220,Visit 2,Study Coordinator,30
+ALB,FJORD-220,Visit 2,Pharmacist,20
+ALB,FJORD-220,Visit 2,Lab Technician,15
+ALB,FJORD-220,Visit 2,Data Entry Specialist,35
+ALB,FJORD-220,Visit 3,Sub-Investigator,20
+ALB,FJORD-220,Visit 3,Study Nurse,30
+ALB,FJORD-220,Visit 3,Study Coordinator,25
+ALB,FJORD-220,Visit 3,Lab Technician,15
+ALB,FJORD-220,Visit 3,Data Entry Specialist,30
+ALB,FJORD-220,Visit 4,Sub-Investigator,20
+ALB,FJORD-220,Visit 4,Study Nurse,30
+ALB,FJORD-220,Visit 4,Study Coordinator,25
+ALB,FJORD-220,Visit 4,Lab Technician,15
+ALB,FJORD-220,Visit 4,Data Entry Specialist,30
+ALB,FJORD-220,Phone Call 1,Study Coordinator,5
+ALB,FJORD-220,Phone Call 1,Data Entry Specialist,10
+ALB,FJORD-220,Phone Call 1,Call Center Agent,15
+ALB,FJORD-220,End of Study Visit,Sub-Investigator,20
+ALB,FJORD-220,End of Study Visit,Study Nurse,30
+ALB,FJORD-220,End of Study Visit,Study Coordinator,25
+ALB,FJORD-220,End of Study Visit,Lab Technician,15
+ALB,FJORD-220,End of Study Visit,Data Entry Specialist,25
+ALB,GLACIER-150,Screening,Principal Investigator,15
+ALB,GLACIER-150,Screening,Sub-Investigator,40
+ALB,GLACIER-150,Screening,Study Nurse,40
+ALB,GLACIER-150,Screening,Study Coordinator,65
+ALB,GLACIER-150,Screening,Lab Technician,20
+ALB,GLACIER-150,Screening,Data Entry Specialist,35
+ALB,GLACIER-150,Visit 1,Principal Investigator,10
+ALB,GLACIER-150,Visit 1,Sub-Investigator,25
+ALB,GLACIER-150,Visit 1,Study Nurse,40
+ALB,GLACIER-150,Visit 1,Study Coordinator,30
+ALB,GLACIER-150,Visit 1,Pharmacist,20
+ALB,GLACIER-150,Visit 1,Lab Technician,15
+ALB,GLACIER-150,Visit 1,Data Entry Specialist,35
+ALB,GLACIER-150,Visit 2,Sub-Investigator,20
+ALB,GLACIER-150,Visit 2,Study Nurse,30
+ALB,GLACIER-150,Visit 2,Study Coordinator,25
+ALB,GLACIER-150,Visit 2,Lab Technician,15
+ALB,GLACIER-150,Visit 2,Data Entry Specialist,30
+ALB,GLACIER-150,Visit 3,Sub-Investigator,20
+ALB,GLACIER-150,Visit 3,Study Nurse,30
+ALB,GLACIER-150,Visit 3,Study Coordinator,25
+ALB,GLACIER-150,Visit 3,Lab Technician,15
+ALB,GLACIER-150,Visit 3,Data Entry Specialist,30
+ALB,HARBOR-330,Screening,Principal Investigator,15
+ALB,HARBOR-330,Screening,Sub-Investigator,35
+ALB,HARBOR-330,Screening,Study Nurse,40
+ALB,HARBOR-330,Screening,Study Coordinator,60
+ALB,HARBOR-330,Screening,Lab Technician,20
+ALB,HARBOR-330,Screening,Data Entry Specialist,45
+ALB,HARBOR-330,Visit 1,Principal Investigator,10
+ALB,HARBOR-330,Visit 1,Sub-Investigator,25
+ALB,HARBOR-330,Visit 1,Study Nurse,45
+ALB,HARBOR-330,Visit 1,Study Coordinator,30
+ALB,HARBOR-330,Visit 1,Pharmacist,20
+ALB,HARBOR-330,Visit 1,Lab Technician,15
+ALB,HARBOR-330,Visit 1,Data Entry Specialist,40
+ALB,HARBOR-330,Visit 2,Sub-Investigator,20
+ALB,HARBOR-330,Visit 2,Study Nurse,30
+ALB,HARBOR-330,Visit 2,Study Coordinator,25
+ALB,HARBOR-330,Visit 2,Lab Technician,15
+ALB,HARBOR-330,Visit 2,Data Entry Specialist,30
+ALB,HARBOR-330,Visit 3,Sub-Investigator,20
+ALB,HARBOR-330,Visit 3,Study Nurse,30
+ALB,HARBOR-330,Visit 3,Study Coordinator,25
+ALB,HARBOR-330,Visit 3,Lab Technician,15
+ALB,HARBOR-330,Visit 3,Data Entry Specialist,35
+ALB,HARBOR-330,Extension Day 1,Principal Investigator,10
+ALB,HARBOR-330,Extension Day 1,Sub-Investigator,25
+ALB,HARBOR-330,Extension Day 1,Study Nurse,45
+ALB,HARBOR-330,Extension Day 1,Study Coordinator,30
+ALB,HARBOR-330,Extension Day 1,Pharmacist,20
+ALB,HARBOR-330,Extension Day 1,Lab Technician,15
+ALB,HARBOR-330,Extension Day 1,Data Entry Specialist,35
+ALB,HARBOR-330,Extension Month 6,Sub-Investigator,20
+ALB,HARBOR-330,Extension Month 6,Study Nurse,30
+ALB,HARBOR-330,Extension Month 6,Study Coordinator,25
+ALB,HARBOR-330,Extension Month 6,Lab Technician,15
+ALB,HARBOR-330,Extension Month 6,Data Entry Specialist,30
+ALB,HARBOR-330,Ext. End,Sub-Investigator,20
+ALB,HARBOR-330,Ext. End,Study Nurse,30
+ALB,HARBOR-330,Ext. End,Study Coordinator,25
+ALB,HARBOR-330,Ext. End,Lab Technician,15
+ALB,HARBOR-330,Ext. End,Data Entry Specialist,30
+ALB,LUMEN-118,Screening,Principal Investigator,15
+ALB,LUMEN-118,Screening,Sub-Investigator,45
+ALB,LUMEN-118,Screening,Study Nurse,40
+ALB,LUMEN-118,Screening,Study Coordinator,55
+ALB,LUMEN-118,Screening,Lab Technician,20
+ALB,LUMEN-118,Screening,Data Entry Specialist,40
+ALB,LUMEN-118,Visit 1,Principal Investigator,10
+ALB,LUMEN-118,Visit 1,Sub-Investigator,25
+ALB,LUMEN-118,Visit 1,Study Nurse,45
+ALB,LUMEN-118,Visit 1,Study Coordinator,30
+ALB,LUMEN-118,Visit 1,Pharmacist,20
+ALB,LUMEN-118,Visit 1,Lab Technician,15
+ALB,LUMEN-118,Visit 1,Data Entry Specialist,35
+ALB,LUMEN-118,Visit 2,Sub-Investigator,20
+ALB,LUMEN-118,Visit 2,Study Nurse,30
+ALB,LUMEN-118,Visit 2,Study Coordinator,25
+ALB,LUMEN-118,Visit 2,Lab Technician,15
+ALB,LUMEN-118,Visit 2,Data Entry Specialist,30
+ALB,LUMEN-118,Visit 3,Sub-Investigator,20
+ALB,LUMEN-118,Visit 3,Study Nurse,30
+ALB,LUMEN-118,Visit 3,Study Coordinator,25
+ALB,LUMEN-118,Visit 3,Lab Technician,15
+ALB,LUMEN-118,Visit 3,Data Entry Specialist,30
+ALB,LUMEN-118,Final Visit,Sub-Investigator,20
+ALB,LUMEN-118,Final Visit,Study Nurse,30
+ALB,LUMEN-118,Final Visit,Study Coordinator,25
+ALB,LUMEN-118,Final Visit,Lab Technician,15
+ALB,LUMEN-118,Final Visit,Data Entry Specialist,30
+BRS,ATLAS-301,Screening,Principal Investigator,15
+BRS,ATLAS-301,Screening,Sub-Investigator,45
+BRS,ATLAS-301,Screening,Study Nurse,50
+BRS,ATLAS-301,Screening,Study Coordinator,65
+BRS,ATLAS-301,Screening,Lab Technician,25
+BRS,ATLAS-301,Screening,Data Entry Specialist,45
+BRS,ATLAS-301,Visit 1,Principal Investigator,10
+BRS,ATLAS-301,Visit 1,Sub-Investigator,25
+BRS,ATLAS-301,Visit 1,Study Nurse,45
+BRS,ATLAS-301,Visit 1,Study Coordinator,30
+BRS,ATLAS-301,Visit 1,Pharmacist,0
+BRS,ATLAS-301,Visit 1,Lab Technician,15
+BRS,ATLAS-301,Visit 1,Data Entry Specialist,40
+BRS,ATLAS-301,Visit 2,Principal Investigator,10
+BRS,ATLAS-301,Visit 2,Sub-Investigator,25
+BRS,ATLAS-301,Visit 2,Study Nurse,50
+BRS,ATLAS-301,Visit 2,Study Coordinator,35
+BRS,ATLAS-301,Visit 2,Pharmacist,20
+BRS,ATLAS-301,Visit 2,Lab Technician,20
+BRS,ATLAS-301,Visit 2,Data Entry Specialist,35
+BRS,ATLAS-301,Phone Call 1,Study Coordinator,5
+BRS,ATLAS-301,Phone Call 1,Data Entry Specialist,10
+BRS,ATLAS-301,Phone Call 1,Call Center Agent,20
+BRS,ATLAS-301,Visit 3,Sub-Investigator,20
+BRS,ATLAS-301,Visit 3,Study Nurse,35
+BRS,ATLAS-301,Visit 3,Study Coordinator,25
+BRS,ATLAS-301,Visit 3,Lab Technician,15
+BRS,ATLAS-301,Visit 3,Data Entry Specialist,35
+BRS,ATLAS-301,Visit 4,Sub-Investigator,20
+BRS,ATLAS-301,Visit 4,Study Nurse,30
+BRS,ATLAS-301,Visit 4,Study Coordinator,30
+BRS,ATLAS-301,Visit 4,Lab Technician,20
+BRS,ATLAS-301,Visit 4,Data Entry Specialist,30
+BRS,ATLAS-301,Unscheduled Visit,Sub-Investigator,25
+BRS,ATLAS-301,Unscheduled Visit,Study Nurse,35
+BRS,ATLAS-301,Unscheduled Visit,Study Coordinator,25
+BRS,ATLAS-301,Unscheduled Visit,Data Entry Specialist,30
+BRS,ATLAS-301,AE Follow-up,Principal Investigator,15
+BRS,ATLAS-301,AE Follow-up,Sub-Investigator,35
+BRS,ATLAS-301,AE Follow-up,Study Coordinator,20
+BRS,ATLAS-301,AE Follow-up,Data Entry Specialist,30
+BRS,ATLAS-301,Data Query Resolution,Study Coordinator,10
+BRS,ATLAS-301,Data Query Resolution,Data Entry Specialist,15
+BRS,ATLAS-301,Early Termination Visit,Sub-Investigator,25
+BRS,ATLAS-301,Early Termination Visit,Study Nurse,20
+BRS,ATLAS-301,Early Termination Visit,Study Coordinator,30
+BRS,ATLAS-301,Early Termination Visit,Data Entry Specialist,35
+BRS,[P-0107] EMBER-404,Enrollment Visit,Principal Investigator,15
+BRS,[P-0107] EMBER-404,Enrollment Visit,Sub-Investigator,45
+BRS,[P-0107] EMBER-404,Enrollment Visit,Study Nurse,50
+BRS,[P-0107] EMBER-404,Enrollment Visit,Study Coordinator,65
+BRS,[P-0107] EMBER-404,Enrollment Visit,Lab Technician,20
+BRS,[P-0107] EMBER-404,Enrollment Visit,Data Entry Specialist,45
+BRS,[P-0107] EMBER-404,Weekly Remote Contact,Data Entry Specialist,5
+BRS,[P-0107] EMBER-404,Weekly Remote Contact,Call Center Agent,10
+BRS,[P-0107] EMBER-404,Illness Visit,Sub-Investigator,25
+BRS,[P-0107] EMBER-404,Illness Visit,Study Nurse,35
+BRS,[P-0107] EMBER-404,Illness Visit,Study Coordinator,20
+BRS,[P-0107] EMBER-404,Illness Visit,Data Entry Specialist,30
+BRS,[P-0107] EMBER-404,Month 6 Visit,Sub-Investigator,20
+BRS,[P-0107] EMBER-404,Month 6 Visit,Study Nurse,35
+BRS,[P-0107] EMBER-404,Month 6 Visit,Study Coordinator,30
+BRS,[P-0107] EMBER-404,Month 6 Visit,Lab Technician,15
+BRS,[P-0107] EMBER-404,Month 6 Visit,Data Entry Specialist,35
+BRS,[P-0107] EMBER-404,Final Visit,Sub-Investigator,20
+BRS,[P-0107] EMBER-404,Final Visit,Study Nurse,35
+BRS,[P-0107] EMBER-404,Final Visit,Study Coordinator,25
+BRS,[P-0107] EMBER-404,Final Visit,Lab Technician,15
+BRS,[P-0107] EMBER-404,Final Visit,Data Entry Specialist,30
+BRS,FJORD-220,Screening,Principal Investigator,15
+BRS,FJORD-220,Screening,Sub-Investigator,40
+BRS,FJORD-220,Screening,Study Nurse,50
+BRS,FJORD-220,Screening,Study Coordinator,70
+BRS,FJORD-220,Screening,Lab Technician,20
+BRS,FJORD-220,Screening,Data Entry Specialist,45
+BRS,FJORD-220,Visit 1,Principal Investigator,10
+BRS,FJORD-220,Visit 1,Sub-Investigator,30
+BRS,FJORD-220,Visit 1,Study Nurse,45
+BRS,FJORD-220,Visit 1,Study Coordinator,35
+BRS,FJORD-220,Visit 1,Pharmacist,20
+BRS,FJORD-220,Visit 1,Lab Technician,15
+BRS,FJORD-220,Visit 1,Data Entry Specialist,40
+BRS,FJORD-220,Visit 2,Principal Investigator,10
+BRS,FJORD-220,Visit 2,Sub-Investigator,30
+BRS,FJORD-220,Visit 2,Study Nurse,50
+BRS,FJORD-220,Visit 2,Study Coordinator,35
+BRS,FJORD-220,Visit 2,Pharmacist,20
+BRS,FJORD-220,Visit 2,Lab Technician,15
+BRS,FJORD-220,Visit 2,Data Entry Specialist,40
+BRS,FJORD-220,Visit 3,Sub-Investigator,20
+BRS,FJORD-220,Visit 3,Study Nurse,30
+BRS,FJORD-220,Visit 3,Study Coordinator,25
+BRS,FJORD-220,Visit 3,Lab Technician,15
+BRS,FJORD-220,Visit 3,Data Entry Specialist,35
+BRS,FJORD-220,Visit 4,Sub-Investigator,20
+BRS,FJORD-220,Visit 4,Study Nurse,35
+BRS,FJORD-220,Visit 4,Study Coordinator,25
+BRS,FJORD-220,Visit 4,Lab Technician,15
+BRS,FJORD-220,Visit 4,Data Entry Specialist,30
+BRS,FJORD-220,Phone Call 1,Study Coordinator,5
+BRS,FJORD-220,Phone Call 1,Data Entry Specialist,10
+BRS,FJORD-220,Phone Call 1,Call Center Agent,15
+BRS,FJORD-220,End of Study Visit,Sub-Investigator,25
+BRS,FJORD-220,End of Study Visit,Study Nurse,30
+BRS,FJORD-220,End of Study Visit,Study Coordinator,30
+BRS,FJORD-220,End of Study Visit,Lab Technician,15
+BRS,FJORD-220,End of Study Visit,Data Entry Specialist,35
+BRS,KESTREL-207,Screening,Principal Investigator,15
+BRS,KESTREL-207,Screening,Sub-Investigator,45
+BRS,KESTREL-207,Screening,Study Nurse,50
+BRS,KESTREL-207,Screening,Study Coordinator,65
+BRS,KESTREL-207,Screening,Lab Technician,20
+BRS,KESTREL-207,Screening,Data Entry Specialist,40
+BRS,KESTREL-207,Visit 1,Principal Investigator,10
+BRS,KESTREL-207,Visit 1,Sub-Investigator,30
+BRS,KESTREL-207,Visit 1,Study Nurse,50
+BRS,KESTREL-207,Visit 1,Study Coordinator,30
+BRS,KESTREL-207,Visit 1,Pharmacist,25
+BRS,KESTREL-207,Visit 1,Lab Technician,15
+BRS,KESTREL-207,Visit 1,Data Entry Specialist,35
+BRS,KESTREL-207,Visit 2,Sub-Investigator,20
+BRS,KESTREL-207,Visit 2,Study Nurse,30
+BRS,KESTREL-207,Visit 2,Study Coordinator,25
+BRS,KESTREL-207,Visit 2,Lab Technician,15
+BRS,KESTREL-207,Visit 2,Data Entry Specialist,30
+BRS,KESTREL-207,Visit 3,Sub-Investigator,25
+BRS,KESTREL-207,Visit 3,Study Nurse,35
+BRS,KESTREL-207,Visit 3,Study Coordinator,30
+BRS,KESTREL-207,Visit 3,Lab Technician,15
+BRS,KESTREL-207,Visit 3,Data Entry Specialist,35
+BRS,KESTREL-207,Final Visit,Sub-Investigator,20
+BRS,KESTREL-207,Final Visit,Study Nurse,35
+BRS,KESTREL-207,Final Visit,Study Coordinator,30
+BRS,KESTREL-207,Final Visit,Lab Technician,20
+BRS,KESTREL-207,Final Visit,Data Entry Specialist,30
+CMB,CORAL-205,Maternal Screening,Principal Investigator,15
+CMB,CORAL-205,Maternal Screening,Sub-Investigator,35
+CMB,CORAL-205,Maternal Screening,Study Nurse,45
+CMB,CORAL-205,Maternal Screening,Study Coordinator,55
+CMB,CORAL-205,Maternal Screening,Lab Technician,15
+CMB,CORAL-205,Maternal Screening,Data Entry Specialist,35
+CMB,CORAL-205,Maternal Visit 1,Principal Investigator,10
+CMB,CORAL-205,Maternal Visit 1,Sub-Investigator,25
+CMB,CORAL-205,Maternal Visit 1,Study Nurse,45
+CMB,CORAL-205,Maternal Visit 1,Study Coordinator,30
+CMB,CORAL-205,Maternal Visit 1,Pharmacist,20
+CMB,CORAL-205,Maternal Visit 1,Lab Technician,15
+CMB,CORAL-205,Maternal Visit 1,Data Entry Specialist,35
+CMB,CORAL-205,Maternal Visit 2,Sub-Investigator,20
+CMB,CORAL-205,Maternal Visit 2,Study Nurse,25
+CMB,CORAL-205,Maternal Visit 2,Study Coordinator,20
+CMB,CORAL-205,Maternal Visit 2,Lab Technician,15
+CMB,CORAL-205,Maternal Visit 2,Data Entry Specialist,30
+CMB,CORAL-205,Delivery Visit,Principal Investigator,15
+CMB,CORAL-205,Delivery Visit,Sub-Investigator,30
+CMB,CORAL-205,Delivery Visit,Study Nurse,45
+CMB,CORAL-205,Delivery Visit,Study Coordinator,25
+CMB,CORAL-205,Delivery Visit,Lab Technician,20
+CMB,CORAL-205,Delivery Visit,Data Entry Specialist,35
+CMB,CORAL-205,Infant Visit 1 (Birth),Sub-Investigator,25
+CMB,CORAL-205,Infant Visit 1 (Birth),Study Nurse,40
+CMB,CORAL-205,Infant Visit 1 (Birth),Study Coordinator,25
+CMB,CORAL-205,Infant Visit 1 (Birth),Lab Technician,15
+CMB,CORAL-205,Infant Visit 1 (Birth),Data Entry Specialist,30
+CMB,CORAL-205,Infant Visit 2 - Month 2,Sub-Investigator,25
+CMB,CORAL-205,Infant Visit 2 - Month 2,Study Nurse,40
+CMB,CORAL-205,Infant Visit 2 - Month 2,Study Coordinator,25
+CMB,CORAL-205,Infant Visit 2 - Month 2,Lab Technician,20
+CMB,CORAL-205,Infant Visit 2 - Month 2,Data Entry Specialist,25
+CMB,CORAL-205,Infant Visit 3 (Month 6),Sub-Investigator,20
+CMB,CORAL-205,Infant Visit 3 (Month 6),Study Nurse,40
+CMB,CORAL-205,Infant Visit 3 (Month 6),Study Coordinator,25
+CMB,CORAL-205,Infant Visit 3 (Month 6),Lab Technician,15
+CMB,CORAL-205,Infant Visit 3 (Month 6),Data Entry Specialist,25
+CMB,CORAL-205,Infant Visit 4 (Month 12),Sub-Investigator,25
+CMB,CORAL-205,Infant Visit 4 (Month 12),Study Nurse,35
+CMB,CORAL-205,Infant Visit 4 (Month 12),Study Coordinator,20
+CMB,CORAL-205,Infant Visit 4 (Month 12),Lab Technician,20
+CMB,CORAL-205,Infant Visit 4 (Month 12),Data Entry Specialist,30
+CMB,EMBER-404,Enrollment Visit,Principal Investigator,15
+CMB,EMBER-404,Enrollment Visit,Sub-Investigator,40
+CMB,EMBER-404,Enrollment Visit,Study Nurse,40
+CMB,EMBER-404,Enrollment Visit,Study Coordinator,60
+CMB,EMBER-404,Enrollment Visit,Lab Technician,20
+CMB,EMBER-404,Enrollment Visit,Data Entry Specialist,35
+CMB,EMBER-404,Weekly Remote Contact,Data Entry Specialist,0
+CMB,EMBER-404,Weekly Remote Contact,Call Center Agent,10
+CMB,EMBER-404,Illness Visit,Sub-Investigator,25
+CMB,EMBER-404,Illness Visit,Study Nurse,25
+CMB,EMBER-404,Illness Visit,Study Coordinator,20
+CMB,EMBER-404,Illness Visit,Data Entry Specialist,25
+CMB,EMBER-404,Month 6 Visit,Sub-Investigator,20
+CMB,EMBER-404,Month 6 Visit,Study Nurse,30
+CMB,EMBER-404,Month 6 Visit,Study Coordinator,25
+CMB,EMBER-404,Month 6 Visit,Lab Technician,15
+CMB,EMBER-404,Month 6 Visit,Data Entry Specialist,30
+CMB,EMBER-404,Final Visit,Sub-Investigator,20
+CMB,EMBER-404,Final Visit,Study Nurse,30
+CMB,EMBER-404,Final Visit,Study Coordinator,25
+CMB,EMBER-404,Final Visit,Lab Technician,15
+CMB,EMBER-404,Final Visit,Data Entry Specialist,25
+CMB,JUNIPER-500,Screening,Principal Investigator,15
+CMB,JUNIPER-500,Screening,Sub-Investigator,40
+CMB,JUNIPER-500,Screening,Study Nurse,45
+CMB,JUNIPER-500,Screening,Study Coordinator,50
+CMB,JUNIPER-500,Screening,Lab Tech,20
+CMB,JUNIPER-500,Screening,Data Entry Specialist,40
+CMB,JUNIPER-500,Visit 1,Principal Investigator,10
+CMB,JUNIPER-500,Visit 1,Sub-Investigator,20
+CMB,JUNIPER-500,Visit 1,Study Nurse,45
+CMB,JUNIPER-500,Visit 1,Study Coordinator,25
+CMB,JUNIPER-500,Visit 1,Pharmacist,20
+CMB,JUNIPER-500,Visit 1,Lab Technician,15
+CMB,JUNIPER-500,Visit 1,Data Entry Specialist,30
+CMB,JUNIPER-500,Visit 2,Sub-Investigator,15
+CMB,JUNIPER-500,Visit 2,Study Nurse,30
+CMB,JUNIPER-500,Visit 2,Study Coordinator,25
+CMB,JUNIPER-500,Visit 2,Lab Technician,15
+CMB,JUNIPER-500,Visit 2,Data Entry Specialist,30
+CMB,JUNIPER-500,Visit 3,Sub-Investigator,20
+CMB,JUNIPER-500,Visit 3,Study Nurse,30
+CMB,JUNIPER-500,Visit 3,Study Coordinator,25
+CMB,JUNIPER-500,Visit 3,Lab Technician,15
+CMB,JUNIPER-500,Visit 3,Data Entry Specialist,30
+CMB,JUNIPER-500,Phone Call 1,Study Coordinator,5
+CMB,JUNIPER-500,Phone Call 1,Data Entry Specialist,10
+CMB,JUNIPER-500,Phone Call 1,Call Center Agent,15
+CMB,JUNIPER-500,Final Visit,Sub-Investigator,20
+CMB,JUNIPER-500,Final Visit,Study Nurse,25
+CMB,JUNIPER-500,Final Visit,Study Coordinator,20
+CMB,JUNIPER-500,Final Visit,Lab Technician,15
+CMB,JUNIPER-500,Final Visit,Data Entry Specialist,30
+DUN,JUNIPER-500,SCREENING,Principal Investigator,15
+DUN,JUNIPER-500,SCREENING,Sub-Investigator,40
+DUN,JUNIPER-500,SCREENING,Study Nurse,50
+DUN,JUNIPER-500,SCREENING,Study Coordinator,70
+DUN,JUNIPER-500,SCREENING,Lab Technician,20
+DUN,JUNIPER-500,SCREENING,Data Entry Specialist,45
+DUN,JUNIPER-500,Visit 1,Principal Investigator,10
+DUN,JUNIPER-500,Visit 1,Sub-Investigator,25
+DUN,JUNIPER-500,Visit 1,Study Nurse,50
+DUN,JUNIPER-500,Visit 1,Study Coordinator,35
+DUN,JUNIPER-500,Visit 1,Pharmacist,20
+DUN,JUNIPER-500,Visit 1,Lab Technician,15
+DUN,JUNIPER-500,Visit 1,Data Entry Specialist,40
+DUN,JUNIPER-500,Visit 2,Sub-Investigator,20
+DUN,JUNIPER-500,Visit 2,Study Nurse,30
+DUN,JUNIPER-500,Visit 2,Study Coordinator,25
+DUN,JUNIPER-500,Visit 2,Lab Technician,n/a
+DUN,JUNIPER-500,Visit 2,Data Entry Specialist,30
+DUN,JUNIPER-500,Visit 3,Sub-Investigator,20
+DUN,JUNIPER-500,Visit 3,Study Nurse,35
+DUN,JUNIPER-500,Visit 3,Study Coordinator,25
+DUN,JUNIPER-500,Visit 3,Lab Technician,15
+DUN,JUNIPER-500,Visit 3,Data Entry Specialist,30
+DUN,JUNIPER-500,Phone Call 1,Study Coordinator,5
+DUN,JUNIPER-500,Phone Call 1,Data Entry Specialist,10
+DUN,JUNIPER-500,Phone Call 1,Call Center Agent,15
+DUN,JUNIPER-500,Final Visit,Sub-Investigator,20
+DUN,JUNIPER-500,Final Visit,Study Nurse,35
+DUN,JUNIPER-500,Final Visit,Study Coordinator,25
+DUN,JUNIPER-500,Final Visit,Lab Technician,15
+DUN,JUNIPER-500,Final Visit,Data Entry Specialist,30
+EVA,FJORD-220,Screening,Principal Investigator,20
+EVA,FJORD-220,Screening,Sub-Investigator,45
+EVA,FJORD-220,Screening,Study Nurse,45
+EVA,FJORD-220,Screening,Study Coordinator,70
+EVA,FJORD-220,Screening,Lab Technician,25
+EVA,FJORD-220,Screening,Data Entry Specialist,45
+EVA,FJORD-220,Visit 1,Principal Investigator,10
+EVA,FJORD-220,Visit 1,Sub-Investigator,30
+EVA,FJORD-220,Visit 1,Study Nurse,50
+EVA,FJORD-220,Visit 1,Study Coordinator,35
+EVA,FJORD-220,Visit 1,Pharmacist,25
+EVA,FJORD-220,Visit 1,Lab Technician,20
+EVA,FJORD-220,Visit 1,Data Entry Specialist,45
+EVA,FJORD-220,Visit 2,Principal Investigator,10
+EVA,FJORD-220,Visit 2,Sub-Investigator,25
+EVA,FJORD-220,Visit 2,Study Nurse,50
+EVA,FJORD-220,Visit 2,Study Coordinator,30
+EVA,FJORD-220,Visit 2,Pharmacist,25
+EVA,FJORD-220,Visit 2,Lab Technician,15
+EVA,FJORD-220,Visit 2,Data Entry Specialist,40
+EVA,FJORD-220,Phone Call 1,Study Coordinator,5
+EVA,FJORD-220,Phone Call 1,Data Entry Specialist,10
+EVA,FJORD-220,Phone Call 1,Call Center Agent,15
+EVA,FJORD-220,End of Study Visit,Sub-Investigator,20
+EVA,FJORD-220,End of Study Visit,Study Nurse,35
+EVA,FJORD-220,End of Study Visit,Study Coordinator,30
+EVA,FJORD-220,End of Study Visit,Lab Technician,20
+EVA,FJORD-220,End of Study Visit,Data Entry Specialist,40
+EVA,JUNIPER-500,Screening,Principal Investigator,15
+EVA,JUNIPER-500,Screening,Sub-Investigator,40
+EVA,JUNIPER-500,Screening,Study Nurse,55
+EVA,JUNIPER-500,Screening,Study Coordinator,75
+EVA,JUNIPER-500,Screening,Lab Technician,25
+EVA,JUNIPER-500,Screening,Data Entry Specialist,40
+EVA,JUNIPER-500,Visit 1,Principal Investigator,10
+EVA,JUNIPER-500,Visit 1,Sub-Investigator,25
+EVA,JUNIPER-500,Visit 1,Study Nurse,55
+EVA,JUNIPER-500,Visit 1,Study Coordinator,35
+EVA,JUNIPER-500,Visit 1,Pharmacist,25
+EVA,JUNIPER-500,Visit 1,Lab Technician,15
+EVA,JUNIPER-500,Visit 1,Data Entry Specialist,40
+EVA,JUNIPER-500,Visit 2,Sub-Investigator,25
+EVA,JUNIPER-500,Visit 2,Study Nurse,30
+EVA,JUNIPER-500,Visit 2,Study Coordinator,30
+EVA,JUNIPER-500,Visit 2,Lab Technician,20
+EVA,JUNIPER-500,Visit 2,Data Entry Specialist,35
+EVA,JUNIPER-500,Visit 3,Sub-Investigator,20
+EVA,JUNIPER-500,Visit 3,Study Nurse,35
+EVA,JUNIPER-500,Visit 3,Study Coordinator,30
+EVA,JUNIPER-500,Visit 3,Lab Technician,15
+EVA,JUNIPER-500,Visit 3,Data Entry Specialist,30
+EVA,JUNIPER-500,Phone Call 1,Study Coordinator,5
+EVA,JUNIPER-500,Phone Call 1,Data Entry Specialist,10
+EVA,JUNIPER-500,Phone Call 1,Call Center Agent,15
+EVA,JUNIPER-500,Final Visit,Sub-Investigator,20
+EVA,JUNIPER-500,Final Visit,Study Nurse,30
+EVA,JUNIPER-500,Final Visit,Study Coordinator,30
+EVA,JUNIPER-500,Final Visit,Lab Technician,20
+EVA,JUNIPER-500,Final Visit,Data Entry Specialist,30
+ALB,LUMEN-118,Visit 2,Study Nurse,35
