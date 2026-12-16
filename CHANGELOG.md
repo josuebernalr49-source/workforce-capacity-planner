@@ -6,6 +6,9 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+- README: link to [clinical-planning-database](https://github.com/josuebernalr49-source/clinical-planning-database), whose SQL gives the same results as this code.
+
 ## [1.0.0] - 2026-12-15
 
 ### Added

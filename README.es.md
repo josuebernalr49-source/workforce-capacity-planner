@@ -272,6 +272,9 @@ Detalle (en inglés): [metodología](docs/methodology.md) ·
   sumas en cada agregación, cada validación de tiempos estándar, la aritmética de
   contratación, la ausencia de doble conteo en la serie unificada, las hojas de Excel escritas
   y la CLI de punta a punta.
+* Las mismas reglas en SQL: [clinical-planning-database](https://github.com/josuebernalr49-source/clinical-planning-database/blob/main/README.es.md)
+  calcula el FTE en DuckDB y obtiene los mismos 6.288 valores, por escenario, centro, cargo y mes
+  ([script](https://github.com/josuebernalr49-source/clinical-planning-database/blob/main/scripts/cross_check.py)).
 * `ruff check` y `ruff format --check` (pyflakes, pycodestyle, isort, bugbear, pyupgrade...).
 * CI en cada push: lint, pruebas en Python 3.11, 3.12, 3.13 y 3.14 (Ubuntu) más Windows, y la
   demo como prueba de humo.

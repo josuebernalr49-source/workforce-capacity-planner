@@ -262,6 +262,9 @@ Details: [methodology](docs/methodology.md) · [data dictionary](docs/data-dicti
   well-known holidays and site overrides, hand-computed FTE, sums across every aggregation,
   each standards check, the hiring arithmetic, no double counting in the unified series,
   the Excel sheets written, and the CLI end to end.
+* The same rules in SQL: [clinical-planning-database](https://github.com/josuebernalr49-source/clinical-planning-database)
+  computes the FTE in DuckDB and gets the same 6,288 values, by scenario, site, role and month
+  ([script](https://github.com/josuebernalr49-source/clinical-planning-database/blob/main/scripts/cross_check.py)).
 * `ruff check` and `ruff format --check` (pyflakes, pycodestyle, isort, bugbear, pyupgrade...).
 * CI on every push: lint, tests on Python 3.11, 3.12, 3.13 and 3.14 (Ubuntu) plus Windows, and
   the demo as a smoke test.
